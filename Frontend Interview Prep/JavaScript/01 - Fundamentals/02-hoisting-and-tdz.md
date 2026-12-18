@@ -4,10 +4,10 @@ category: 01 - Fundamentals
 type: theory
 priority: critical
 related_code: ./02-hoisting-and-tdz.js
-status: todo
-confidence: 0
+status: studied
+confidence: 3
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-18
 ---
 
 # Hoisting & Temporal Dead Zone (TDZ)
@@ -48,3 +48,9 @@ last_practiced: null
    - Yes, they are hoisted into the Lexical Environment during the Creation Phase, but remain uninitialized in the TDZ until execution reaches their declaration.
 2. **Why does `var fn = () => {}` throw `TypeError` instead of `ReferenceError` when called early?**
    - `fn` is hoisted as `var` with initial value `undefined`, and invoking `undefined()` is a `TypeError`.
+
+## Practice Notes (`2026-12-18` — Mock Round)
+
+- **TDZ Shadowing Proof**: Inside `{ console.log(x); let x = 20; }`, even if an outer `let x = 10` exists, `ReferenceError` is thrown because the inner `let x` is hoisted into the block's TDZ and shadows the outer binding.
+- **Parameter Default TDZ**: Default parameters evaluate left-to-right; referencing a later parameter (`function(a = b, b = 2)`) throws `ReferenceError`.
+- **Unreachable `if (false)` `var`**: `var` inside `if (false)` is still hoisted as `undefined` during Creation Phase because conditions are not evaluated until Execution Phase.
