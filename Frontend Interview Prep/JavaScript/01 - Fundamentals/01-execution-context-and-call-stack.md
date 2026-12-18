@@ -55,3 +55,6 @@ An **Execution Context (EC)** is the abstract environment in which JavaScript co
 - **Creation Phase**: Never assigns variable values (`var` -> `undefined`, `let`/`const` -> TDZ); values are assigned only during the Execution Phase.
 - **Lexical Scoping**: A function's `outer` lexical environment reference is bound at **definition time** (where it is written), whereas `this` is bound at **call time**.
 - **Hoisting Precedence**: Function declarations take precedence over `var` declarations during Creation Phase (`typeof fn` is `"function"` before assignment).
+- **Redeclaration Rule**: `let`/`const` + `function` with the same name in the same scope throws a **parse-time `SyntaxError`**.
+- **`typeof` on Functions**: A function expression assigned to a variable has `typeof fn === "function"` (not `"object"`).
+- **Sync `try/catch` vs Async Callbacks**: `try/catch` only catches errors thrown synchronously while its frame is on the Call Stack; errors inside `setTimeout` run on a fresh Call Stack and must be caught inside the callback.

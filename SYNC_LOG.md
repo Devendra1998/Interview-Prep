@@ -3,7 +3,7 @@ title: Interview Prep Two-Way Sync Log
 github_repo: https://github.com/Devendra1998/Interview-Prep.git
 github_branch: main
 gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
-last_sync_at: 2026-12-18T17:25:00+05:30
+last_sync_at: 2026-12-18T17:46:00+05:30
 last_modified_by: Modified by Laptop
 sync_status: in-sync
 ---
@@ -52,4 +52,5 @@ This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (P
 | 2026-12-18 16:31 IST | GitHub / Laptop | `Modified by Laptop` | `PROGRESS.md`, `.gitignore`, `Backend Interview Prep/.gitkeep`, `Frontend Interview Prep/JavaScript/01 - Fundamentals/*` (22 files), `02`–`08/.gitkeep` | GitHub commit `5184597` | Initialized repo and pushed JavaScript Fundamentals (`01`–`11` `.md` + 10 `.js` + `README.md`) + `PROGRESS.md` | GitHub (`main`) |
 | 2026-12-18 16:38 IST | Google Drive / Laptop | `Modified by Laptop` | `PROGRESS.md`, `Frontend Interview Prep/JavaScript/01 - Fundamentals/*` (22 files) | Drive root `1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz` | Uploaded folder tree, `PROGRESS.md`, and all 22 `01 - Fundamentals` files; trashed 2 duplicate uploads | Google Drive |
 | 2026-12-18 16:40 IST | GitHub & Google Drive | `Modified by Laptop` | `SYNC_LOG.md` | `84d975a` / `1AdfiWYgwxIG2dK8qZDsNQ1IxJSpBkrYO` | Created two-way sync tracker in both GitHub and Google Drive | GitHub & Google Drive |
-| 2026-12-18 17:25 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/01-execution-context-and-call-stack.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive update | Completed mock round on Execution Context (`status: studied`, `confidence: 3/5`) and added practice notes | GitHub & Google Drive |
+| 2026-12-18 17:25 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/01-execution-context-and-call-stack.md`, `PROGRESS.md`, `SYNC_LOG.md` | `009a720` / Drive updated | Completed mock round on Execution Context (`status: studied`, `confidence: 3/5`) and added practice notes | GitHub & Google Drive |
+| 2026-12-18 17:46 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/01-execution-context-and-stack.js`, `01-execution-context-and-call-stack.md`, `SYNC_LOG.md` | Pending push / Drive update | Added 3 code-round demos (`let`+`function` SyntaxError, `typeof fn === "function"`, sync `try/catch` vs `setTimeout`) | GitHub & Google Drive |
