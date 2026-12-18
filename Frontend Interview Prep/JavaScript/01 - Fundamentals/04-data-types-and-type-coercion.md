@@ -4,10 +4,10 @@ category: 01 - Fundamentals
 type: theory
 priority: high
 related_code: ./04-coercion-and-equality.js
-status: todo
-confidence: 0
+status: studied
+confidence: 3
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-18
 ---
 
 # Data Types, Memory Model & Type Coercion
@@ -59,3 +59,9 @@ Everything else (including `[]`, `{}`, `"0"`, `"false"`, `new Boolean(false)`) i
    - `undefined` means a variable is declared/missing a value (system default); `null` is an intentional assignment representing "no value".
 3. **Why is `0.1 + 0.2 !== 0.3`?**
    - IEEE 754 binary floating-point representation cannot represent `0.1` and `0.2` exactly (`0.30000000000000004`). Compare using `Number.EPSILON`.
+
+## Practice Notes (`2026-12-18` — Mock Round)
+
+- **Boolean & Array `==` Traps**: `"0" == false`, `[] == false`, and `[] == ""` are all `true` (`false -> 0`, `[] -> "" -> 0`).
+- **Plain Object Type Check**: `typeof [] === "object"` and `typeof null === "object"`; check non-array objects with `typeof val === "object" && val !== null && !Array.isArray(val)` (there is no `Object.prototype.isObject`).
+- **`isNaN` vs `Number.isNaN`**: Global `isNaN("hello")` coerces to `Number("hello")` (`NaN`) and returns `true`, whereas `Number.isNaN("hello")` performs no coercion and safely returns `false`.
