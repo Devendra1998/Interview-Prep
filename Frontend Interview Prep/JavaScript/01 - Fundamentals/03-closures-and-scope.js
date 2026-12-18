@@ -53,3 +53,35 @@ function once(fn) {
 const initApp = once((env) => `Initialized in ${env}`);
 console.log(initApp("prod")); // "Initialized in prod"
 console.log(initApp("dev"));  // "Initialized in prod" (cached, not re-run)
+
+// Preserving caller `this` via `fn.apply(this, args)` on an object method
+const service = {
+  name: "AuthService",
+  init: once(function () {
+    return `${this.name} ready`;
+  }),
+};
+console.log("once preserving `this`:", service.init()); // "AuthService ready"
+
+// Q4: Independent closure instances (each call creates a fresh Lexical Environment)
+console.log("\n--- Q4: Independent Closure Instances ---");
+function outerCounter() {
+  let count = 0;
+  return function inner() {
+    count++;
+    return count;
+  };
+}
+const fn1 = outerCounter();
+const fn2 = outerCounter();
+console.log("fn1(), fn1(), fn2():", fn1(), fn1(), fn2()); // 1 2 1
+
+// Q5: Fixing `var` loop closure WITHOUT `let` (using IIFE)
+console.log("\n--- Q5: var loop fix with IIFE ---");
+const iifeCallbacks = [];
+for (var k = 0; k < 3; k++) {
+  ((idx) => {
+    iifeCallbacks.push(() => idx);
+  })(k);
+}
+console.log("IIFE var callbacks:", iifeCallbacks.map((fn) => fn())); // [0, 1, 2]

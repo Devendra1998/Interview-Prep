@@ -16,7 +16,7 @@ last_updated: 2026-12-18
 | --- | --- | --- | --- | --- | --- |
 | 01 | Execution Context & Call Stack | `studied` | 3/5 | Modified by Laptop | [01-execution-context-and-call-stack.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/01-execution-context-and-call-stack.md) |
 | 02 | Hoisting & Temporal Dead Zone | `studied` | 3/5 | Modified by Laptop | [02-hoisting-and-tdz.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/02-hoisting-and-tdz.md) |
-| 03 | Scope, Lexical Env & Closures | `todo` | 0/5 | Modified by Laptop | [03-scope-closures-and-lexical-env.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/03-scope-closures-and-lexical-env.md) |
+| 03 | Scope, Lexical Env & Closures | `studied` | 3/5 | Modified by Laptop | [03-scope-closures-and-lexical-env.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/03-scope-closures-and-lexical-env.md) |
 | 04 | Data Types, Memory & Coercion | `todo` | 0/5 | Modified by Laptop | [04-data-types-and-type-coercion.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/04-data-types-and-type-coercion.md) |
 | 05 | `this` Keyword & Binding Rules | `todo` | 0/5 | Modified by Laptop | [05-this-keyword-and-binding.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/05-this-keyword-and-binding.md) |
 | 06 | Prototypes & Inheritance | `todo` | 0/5 | Modified by Laptop | [06-prototypes-and-inheritance.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/06-prototypes-and-inheritance.md) |

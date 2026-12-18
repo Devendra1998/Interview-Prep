@@ -4,10 +4,10 @@ category: 01 - Fundamentals
 type: theory
 priority: critical
 related_code: ./03-closures-and-scope.js
-status: todo
-confidence: 0
+status: studied
+confidence: 3
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-18
 ---
 
 # Scope, Lexical Environment & Closures
@@ -50,3 +50,10 @@ last_practiced: null
    - `var` is function-scoped, so all 3 callbacks close over the **same** `i` binding, which equals `3` when the timers run. Using `let` creates a fresh block-scoped `i` per iteration.
 2. **Do closures store values or references?**
    - References to the lexical environment bindings.
+
+## Practice Notes (`2026-12-18` — Mock Round)
+
+- **Independent Closure Instances**: Calling an outer factory twice (`fn1 = outer(); fn2 = outer()`) creates two separate Lexical Environments (`fn1(), fn1(), fn2()` -> `1, 2, 1`).
+- **`var` Loop Fix Without `let`**: Wrap the push/timer inside an IIFE (`((idx) => ...)(i)`) so each iteration creates a new function-scoped parameter `idx`.
+- **Preserving `this` in Wrapper Utilities**: `fn.apply(this, args)` inside `once`/`debounce` ensures method calls like `obj.init()` keep `this === obj`.
+- **Memory Leaks**: Long-lived closures (e.g., unremoved event listeners) keep referenced outer objects reachable for Mark-and-Sweep GC, preventing collection.
