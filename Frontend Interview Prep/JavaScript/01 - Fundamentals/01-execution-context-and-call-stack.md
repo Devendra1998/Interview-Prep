@@ -3,10 +3,10 @@ topic: Execution Context & Call Stack
 category: 01 - Fundamentals
 type: theory
 priority: critical
-status: todo
-confidence: 0
+status: studied
+confidence: 3
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-18
 ---
 
 # Execution Context & Call Stack
@@ -49,3 +49,9 @@ An **Execution Context (EC)** is the abstract environment in which JavaScript co
    - Both are environment records with an outer reference, but `var` declarations live in the Variable Environment (function/global scoped), whereas `let`/`const` live in the Lexical Environment (block scoped).
 3. **Why is JavaScript called single-threaded?**
    - It has one Call Stack, so only one synchronous frame executes at a time (async tasks are offloaded to host/runtime APIs and queued via the Event Loop).
+
+## Practice Notes (`2026-12-18` — Mock Round: 3.5/5)
+
+- **Creation Phase**: Never assigns variable values (`var` -> `undefined`, `let`/`const` -> TDZ); values are assigned only during the Execution Phase.
+- **Lexical Scoping**: A function's `outer` lexical environment reference is bound at **definition time** (where it is written), whereas `this` is bound at **call time**.
+- **Hoisting Precedence**: Function declarations take precedence over `var` declarations during Creation Phase (`typeof fn` is `"function"` before assignment).
