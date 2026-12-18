@@ -1,0 +1,37 @@
+---
+title: Interview Prep Progress Tracker
+last_modified_by: Modified by Laptop
+last_updated: 2026-12-18
+---
+
+# Interview Prep Progress Tracker
+
+> **Sync Rule**: Use `Modified by Laptop` when edited from laptop/Git, and `Modified by Phone` when edited from mobile/Google Drive.
+
+## Frontend Interview Prep — JavaScript
+
+### 01 - Fundamentals
+
+| # | Topic | Status | Confidence (1-5) | Last Modified By | File |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Execution Context & Call Stack | `todo` | 0/5 | Modified by Laptop | [01-execution-context-and-call-stack.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/01-execution-context-and-call-stack.md) |
+| 02 | Hoisting & Temporal Dead Zone | `todo` | 0/5 | Modified by Laptop | [02-hoisting-and-tdz.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/02-hoisting-and-tdz.md) |
+| 03 | Scope, Lexical Env & Closures | `todo` | 0/5 | Modified by Laptop | [03-scope-closures-and-lexical-env.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/03-scope-closures-and-lexical-env.md) |
+| 04 | Data Types, Memory & Coercion | `todo` | 0/5 | Modified by Laptop | [04-data-types-and-type-coercion.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/04-data-types-and-type-coercion.md) |
+| 05 | `this` Keyword & Binding Rules | `todo` | 0/5 | Modified by Laptop | [05-this-keyword-and-binding.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/05-this-keyword-and-binding.md) |
+| 06 | Prototypes & Inheritance | `todo` | 0/5 | Modified by Laptop | [06-prototypes-and-inheritance.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/06-prototypes-and-inheritance.md) |
+| 07 | ES6+ Modern Features | `todo` | 0/5 | Modified by Laptop | [07-es6-plus-features.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/07-es6-plus-features.md) |
+| 08 | Memory Management & GC | `todo` | 0/5 | Modified by Laptop | [08-memory-management-and-gc.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/08-memory-management-and-gc.md) |
+| 09 | Functions, Currying, IIFE & Strict Mode | `todo` | 0/5 | Modified by Laptop | [09-functions-currying-iife-and-strict-mode.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/09-functions-currying-iife-and-strict-mode.md) |
+| 10 | Objects, Copying & Descriptors | `todo` | 0/5 | Modified by Laptop | [10-objects-copying-descriptors-and-immutability.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/10-objects-copying-descriptors-and-immutability.md) |
+| 11 | Error Handling, Operators & Gotchas | `todo` | 0/5 | Modified by Laptop | [11-error-handling-operators-and-gotchas.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/11-error-handling-operators-and-gotchas.md) |
+
+## Upcoming JavaScript Modules
+
+- [ ] `02 - Async JavaScript`
+- [ ] `03 - Coding & Polyfills`
+- [ ] `04 - Browser APIs & DOM`
+- [ ] `05 - Machine Coding`
+- [ ] `06 - Architecture & Internals`
+- [ ] `07 - OOP & Functional Programming`
+- [ ] `08 - Security & Performance`

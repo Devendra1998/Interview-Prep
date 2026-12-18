@@ -1,0 +1,50 @@
+/**
+ * Topic: Objects, Copying, Property Descriptors & Immutability
+ * Run: node 10-objects-copy-and-descriptors.js
+ */
+"use strict";
+
+// Q1: Shallow copy vs JSON copy vs structuredClone
+console.log("--- Q1: Copying Comparison ---");
+const original = {
+  title: "JS",
+  nested: { level: 1 },
+  createdAt: new Date("2026-01-01T00:00:00.000Z"),
+  optional: undefined,
+};
+
+const shallow = { ...original };
+shallow.nested.level = 99;
+console.log("Original nested.level after shallow edit:", original.nested.level); // 99 (mutated!)
+
+const jsonCopy = JSON.parse(JSON.stringify(original));
+console.log("JSON copy typeof createdAt:", typeof jsonCopy.createdAt); // "string"
+console.log("JSON copy has 'optional' key?:", "optional" in jsonCopy);  // false
+
+const deep = structuredClone(original);
+deep.nested.level = 500;
+console.log("Original nested.level after structuredClone edit:", original.nested.level); // 99
+console.log("structuredClone Date instanceof Date:", deep.createdAt instanceof Date);    // true
+
+// Q2: Object.freeze is shallow
+console.log("\n--- Q2: Object.freeze Shallow Behavior ---");
+const config = Object.freeze({ env: "prod", flags: { beta: false } });
+config.flags.beta = true; // succeeds because nested object isn't frozen
+console.log("Frozen object's nested flag:", config.flags.beta); // true
+try {
+  config.env = "dev"; // throws TypeError in strict mode
+} catch (err) {
+  console.log("Top-level mutation error:", err.name); // TypeError
+}
+
+// Q3: Property Descriptors (`Object.defineProperty`)
+console.log("\n--- Q3: Property Descriptors ---");
+const account = { id: 101 };
+Object.defineProperty(account, "secretPin", {
+  value: 1234,
+  writable: false,
+  enumerable: false,
+  configurable: false,
+});
+console.log("Object.keys(account):", Object.keys(account)); // ["id"]
+console.log("Object.getOwnPropertyNames:", Object.getOwnPropertyNames(account)); // ["id", "secretPin"]
