@@ -1,0 +1,54 @@
+---
+title: Interview Prep Two-Way Sync Log
+github_repo: https://github.com/Devendra1998/Interview-Prep.git
+github_branch: main
+gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
+last_sync_at: 2026-12-18T16:40:00+05:30
+last_modified_by: Modified by Laptop
+sync_status: in-sync
+---
+
+# Interview Prep — GitHub ↔ Google Drive Sync Log
+
+This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (Phone)** with exact file paths so both sources stay synchronized.
+
+## Sync Protocol
+
+1. **Editing from Phone (Google Drive)**:
+   - Update the target file (or add a note/update) in Google Drive and mark `Modified by Phone` inside that file.
+   - Add a new row under **Pending Queue** below with `Source: Google Drive`, `Device Tag: Modified by Phone`, and the exact relative `File Path`.
+2. **Syncing on Laptop (GitHub + Local)**:
+   - Read pending entries from Google Drive (via `gdrive`), pull updated files into the local `Interview Prep` folder, commit & push to GitHub (`main`), and mark those rows `synced` under **Sync History Log**.
+   - Whenever new topics or edits are pushed from Laptop (`Modified by Laptop`), upload/update the same files in Google Drive and log the commit SHA + relative path here.
+
+## Folder ID Mapping (Local / GitHub ↔ Google Drive)
+
+| Relative Path | Google Drive ID | Notes |
+| --- | --- | --- |
+| `/` (`Interview Prep`) | `1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz` | Repo root |
+| `PROGRESS.md` | `18n8yxBRZ6Z8_t1GnkiFz4QVoJ2NJO-ez` | Master progress tracker |
+| `Backend Interview Prep/` | `1vZIKUm_vkCsUpRLis8IdJAxLpkFqc04l` | Placeholder (`.gitkeep` on GitHub) |
+| `Frontend Interview Prep/` | `1H9VNl707PRu8g2O-oLPMW0-VsQaoUaWQ` | Frontend root |
+| `Frontend Interview Prep/JavaScript/` | `1WvCP2_Q9_OEhnk3cy2215zMZ70C2xoJP` | JS interview modules |
+| `Frontend Interview Prep/JavaScript/01 - Fundamentals/` | `1f4zyJ1LvgsSbkXoL3XmpsUQ7JrgaXQIH` | 22 files synced (`.md` + `.js`) |
+| `Frontend Interview Prep/JavaScript/02 - Async JavaScript/` | `1YgRx87sYx6BFE-Z7ZrLFMV-V5JjNLc3r` | Upcoming |
+| `Frontend Interview Prep/JavaScript/03 - Coding & Polyfills/` | `1N4b6PDIL218xQjjZONXXZr2TIQgaY9qh` | Upcoming |
+| `Frontend Interview Prep/JavaScript/04 - Browser APIs & DOM/` | `1iJGJu3hq6VrUGTpaicxvtjpotma3dEW5` | Upcoming |
+| `Frontend Interview Prep/JavaScript/05 - Machine Coding/` | `1NSY1rtv7l8Mqq9W7BOrMRD_uHjeKfII6` | Upcoming |
+| `Frontend Interview Prep/JavaScript/06 - Architecture & Internals/` | `1fg103gMX70x8Hy2m8cLSnsQlbo8opy4X` | Upcoming |
+| `Frontend Interview Prep/JavaScript/07 - OOP & Functional Programming/` | `181dlLuW-HDssKd9uyNJRlslNGaIXU7kc` | Upcoming |
+| `Frontend Interview Prep/JavaScript/08 - Security & Performance/` | `1AZekCHd4nbcHXwA61N1d_HcjkjJIdUiO` | Upcoming |
+
+## Pending Queue (Changes Waiting to Sync)
+
+| Timestamp | Source | Device Tag | File Path | Change Summary | Target Sync |
+| --- | --- | --- | --- | --- | --- |
+| _None_ | — | — | — | All files currently in sync | — |
+
+## Sync History Log
+
+| Timestamp | Source | Device Tag | File Path(s) | Reference (Commit / Drive ID) | Summary | Synced To |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 16:31 IST | GitHub / Laptop | `Modified by Laptop` | `PROGRESS.md`, `.gitignore`, `Backend Interview Prep/.gitkeep`, `Frontend Interview Prep/JavaScript/01 - Fundamentals/*` (22 files), `02`–`08/.gitkeep` | GitHub commit `5184597` | Initialized repo and pushed JavaScript Fundamentals (`01`–`11` `.md` + 10 `.js` + `README.md`) + `PROGRESS.md` | GitHub (`main`) |
+| 2026-12-18 16:38 IST | Google Drive / Laptop | `Modified by Laptop` | `PROGRESS.md`, `Frontend Interview Prep/JavaScript/01 - Fundamentals/*` (22 files) | Drive root `1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz` | Uploaded folder tree, `PROGRESS.md`, and all 22 `01 - Fundamentals` files; trashed 2 duplicate uploads | Google Drive |
+| 2026-12-18 16:40 IST | GitHub & Google Drive | `Modified by Laptop` | `SYNC_LOG.md` | — | Created two-way sync tracker in both GitHub and Google Drive | GitHub & Google Drive |
