@@ -42,3 +42,44 @@ const dict = Object.create(null);
 dict.key = "value";
 console.log("Prototype of dict:", Object.getPrototypeOf(dict)); // null
 console.log("Has toString?:", "toString" in dict);              // false
+try {
+  console.log(dict.hasOwnProperty("key"));
+} catch (err) {
+  console.log("dict.hasOwnProperty error:", err.name, "-", err.message); // TypeError
+}
+console.log("Object.hasOwn(dict, 'key'):", Object.hasOwn(dict, "key")); // true
+
+// Q4: `.prototype` on constructor vs `Object.getPrototypeOf` on instance
+console.log("\n--- Q4: .prototype vs Object.getPrototypeOf ---");
+console.log("dog.prototype:", dog.prototype); // undefined (instances don't have .prototype)
+console.log(
+  "Object.getPrototypeOf(dog) === Dog.prototype:",
+  Object.getPrototypeOf(dog) === Dog.prototype
+); // true
+console.log(
+  "Object.getPrototypeOf(Dog) === Function.prototype:",
+  Object.getPrototypeOf(Dog) === Function.prototype
+); // true
+
+// Q5: Property shadowing & `delete` fallback to prototype
+console.log("\n--- Q5: Property Shadowing & delete ---");
+function Car() {}
+Car.prototype.wheels = 4;
+const c1 = new Car();
+const c2 = new Car();
+c1.wheels = 6; // creates own property on c1; does NOT mutate Car.prototype
+console.log("c1.wheels, c2.wheels:", c1.wheels, c2.wheels); // 6 4
+delete c1.wheels;
+console.log("c1.wheels after delete:", c1.wheels); // 4 (falls back to prototype)
+
+// Q6: ES6 `class` non-enumerable methods & static inheritance
+console.log("\n--- Q6: ES6 class differences ---");
+class Parent {
+  static info() {
+    return "Static from Parent";
+  }
+  greet() {}
+}
+class Child extends Parent {}
+console.log("Child.info():", Child.info()); // "Static from Parent"
+console.log("Object.keys(Parent.prototype):", Object.keys(Parent.prototype)); // [] (non-enumerable)
