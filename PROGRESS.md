@@ -21,7 +21,7 @@ last_updated: 2026-12-19
 | 05 | `this` Keyword & Binding Rules | `studied` | 4/5 | Modified by Laptop | [05-this-keyword-and-binding.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/05-this-keyword-and-binding.md) |
 | 06 | Prototypes & Inheritance | `studied` | 2/5 | Modified by Laptop | [06-prototypes-and-inheritance.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/06-prototypes-and-inheritance.md) |
 | 07 | ES6+ Modern Features | `studied` | 3/5 | Modified by Laptop | [07-es6-plus-features.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/07-es6-plus-features.md) |
-| 08 | Memory Management & GC | `todo` | 0/5 | Modified by Laptop | [08-memory-management-and-gc.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/08-memory-management-and-gc.md) |
+| 08 | Memory Management & GC | `studied` | 4/5 | Modified by Laptop | [08-memory-management-and-gc.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/08-memory-management-and-gc.md) |
 | 09 | Functions, Currying, IIFE & Strict Mode | `todo` | 0/5 | Modified by Laptop | [09-functions-currying-iife-and-strict-mode.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/09-functions-currying-iife-and-strict-mode.md) |
 | 10 | Objects, Copying & Descriptors | `todo` | 0/5 | Modified by Laptop | [10-objects-copying-descriptors-and-immutability.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/10-objects-copying-descriptors-and-immutability.md) |
 | 11 | Error Handling, Operators & Gotchas | `todo` | 0/5 | Modified by Laptop | [11-error-handling-operators-and-gotchas.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/11-error-handling-operators-and-gotchas.md) |

@@ -3,10 +3,10 @@ topic: Memory Management & Garbage Collection
 category: 01 - Fundamentals
 type: theory
 priority: medium
-status: todo
-confidence: 0
+status: studied
+confidence: 4
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-19
 ---
 
 # Memory Management & Garbage Collection
@@ -44,3 +44,10 @@ Modern JS engines (like V8) use **Mark-and-Sweep** (with generational optimizati
    - Not under Mark-and-Sweep, as long as neither is reachable from any root.
 2. **How can `WeakMap` prevent memory leaks?**
    - Keys are held weakly; once a DOM node or object is no longer referenced elsewhere, its `WeakMap` entry is automatically eligible for GC.
+
+## Practice Notes (`2026-12-19` — Mock Round: 3.5/5)
+
+- **Closure Captured Primitives**: Variables captured by a closure are promoted from the Stack to the **Heap** (inside the Lexical Environment object) so they survive after the outer function returns.
+- **Root Reachability vs Reference Counting**: Reference Counting fails on circular references (`count > 0`), whereas Mark-and-Sweep checks reachability from **Roots** (`window`, Call Stack, active closures) and cleanly frees unreachable cycles.
+- **Detached DOM Nodes**: Removing an element from the DOM (`el.remove()`) does NOT free its memory (or its subtree) if a JS variable/array/closure still holds a reference to it.
+- **Listener Cleanup**: Global listeners (`window`/`document`) attach closures to Roots; clean up with `removeEventListener` or `{ signal: controller.signal }` + `controller.abort()`.
