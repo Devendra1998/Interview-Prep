@@ -4,10 +4,10 @@ category: 01 - Fundamentals
 type: theory
 priority: high
 related_code: ./07-es6-plus-features.js
-status: todo
-confidence: 0
+status: studied
+confidence: 3
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-19
 ---
 
 # ES6+ Modern JavaScript Features
@@ -49,3 +49,11 @@ last_practiced: null
 ### 6. ES Modules (ESM) vs CommonJS (CJS)
 - **ESM (`import`/`export`)**: Static structure (enables tree-shaking), live read-only bindings, async loading, strict mode by default.
 - **CJS (`require`/`module.exports`)**: Dynamic/runtime loading, exports value copies (for primitives), synchronous.
+
+## Practice Notes (`2026-12-19` — Mock Round)
+
+- **Destructuring Default Trigger**: Defaults only activate on `undefined`, NOT `null` (`const { b = 2 } = { b: null }` yields `b === null`).
+- **`Map` Object-Key Identity**: `map.set({ id: 1 }, val)` followed by `map.get({ id: 1 })` returns `undefined` because two object literals have distinct references; keep the same object reference for lookup.
+- **`Symbol` Visibility**: `Object.keys()` and `JSON.stringify()` skip `Symbol` keys; inspect them with `Object.getOwnPropertySymbols()` or `Reflect.ownKeys()`.
+- **Generator Execution**: Calling `gen()` only creates the suspended generator object; body code executes lazily up to the next `yield` on each `.next()` call, returning `{ value, done }`.
+- **ESM Live Bindings**: Imported ESM bindings reflect updated values mutated inside the exporting module (unlike CommonJS primitive copies), though importers cannot reassign them directly.

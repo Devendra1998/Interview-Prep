@@ -3,7 +3,7 @@ title: Interview Prep Two-Way Sync Log
 github_repo: https://github.com/Devendra1998/Interview-Prep.git
 github_branch: main
 gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
-last_sync_at: 2026-12-19T10:41:00+05:30
+last_sync_at: 2026-12-19T17:34:00+05:30
 last_modified_by: Modified by Laptop
 sync_status: in-sync
 ---
@@ -58,4 +58,5 @@ This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (P
 | 2026-12-18 19:53 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/03-closures-and-scope.js`, `03-scope-closures-and-lexical-env.md`, `PROGRESS.md`, `SYNC_LOG.md` | `b2503ea` / Drive pending | Completed Scope & Closures mock round (`status: studied`, `confidence: 3/5`) and added independent instances, IIFE `var` loop fix, and `once` `this` demos | GitHub (`b2503ea`) |
 | 2026-12-18 20:16 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/04-coercion-and-equality.js`, `04-data-types-and-type-coercion.md`, `PROGRESS.md`, `SYNC_LOG.md` | `37338bf` / Drive updated | Completed Data Types & Coercion mock round (`status: studied`, `confidence: 3/5`) and added `==`, `isNaN`, plain object, and `Number.EPSILON` demos | GitHub & Google Drive |
 | 2026-12-19 09:42 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/05-this-binding.js`, `05-this-keyword-and-binding.md`, `PROGRESS.md`, `SYNC_LOG.md` | `75b06e6` / Drive updated | Completed `this` Keyword & Binding mock round (`status: studied`, `confidence: 4/5`) and added nested regular/arrow, double `bind`, `setTimeout` fixes, and constructor return demos | GitHub & Google Drive |
-| 2026-12-19 10:41 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/06-prototypes-inheritance.js`, `06-prototypes-and-inheritance.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive update | Completed Prototypes & Inheritance mock round (`status: studied`, `confidence: 2/5`) and added `.prototype` vs `getPrototypeOf`, shadowing+`delete`, `hasOwnProperty` trap, and `class` demos | GitHub & Google Drive |
+| 2026-12-19 10:41 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/06-prototypes-inheritance.js`, `06-prototypes-and-inheritance.md`, `PROGRESS.md`, `SYNC_LOG.md` | `59313b9` / Drive updated | Completed Prototypes & Inheritance mock round (`status: studied`, `confidence: 2/5`) and added `.prototype` vs `getPrototypeOf`, shadowing+`delete`, `hasOwnProperty` trap, and `class` demos | GitHub & Google Drive |
+| 2026-12-19 17:34 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/07-es6-plus-features.js`, `07-es6-plus-features.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive update | Completed ES6+ Modern Features mock round (`status: studied`, `confidence: 3/5`) and added destructuring `null` vs `undefined`, `Map` key reference, `Symbol`, and Generator demos | GitHub & Google Drive |
