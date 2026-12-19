@@ -3,7 +3,7 @@ title: Interview Prep Two-Way Sync Log
 github_repo: https://github.com/Devendra1998/Interview-Prep.git
 github_branch: main
 gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
-last_sync_at: 2026-12-19T18:16:00+05:30
+last_sync_at: 2026-12-19T20:06:00+05:30
 last_modified_by: Modified by Laptop
 sync_status: in-sync
 ---
@@ -60,4 +60,5 @@ This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (P
 | 2026-12-19 09:42 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/05-this-binding.js`, `05-this-keyword-and-binding.md`, `PROGRESS.md`, `SYNC_LOG.md` | `75b06e6` / Drive updated | Completed `this` Keyword & Binding mock round (`status: studied`, `confidence: 4/5`) and added nested regular/arrow, double `bind`, `setTimeout` fixes, and constructor return demos | GitHub & Google Drive |
 | 2026-12-19 10:41 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/06-prototypes-inheritance.js`, `06-prototypes-and-inheritance.md`, `PROGRESS.md`, `SYNC_LOG.md` | `59313b9` / Drive updated | Completed Prototypes & Inheritance mock round (`status: studied`, `confidence: 2/5`) and added `.prototype` vs `getPrototypeOf`, shadowing+`delete`, `hasOwnProperty` trap, and `class` demos | GitHub & Google Drive |
 | 2026-12-19 17:34 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/07-es6-plus-features.js`, `07-es6-plus-features.md`, `PROGRESS.md`, `SYNC_LOG.md` | `bd347f5` / Drive updated | Completed ES6+ Modern Features mock round (`status: studied`, `confidence: 3/5`) and added destructuring `null` vs `undefined`, `Map` key reference, `Symbol`, and Generator demos | GitHub & Google Drive |
-| 2026-12-19 18:16 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/08-memory-management-and-gc.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive update | Completed Memory Management & GC mock round (`status: studied`, `confidence: 4/5`) and added practice notes | GitHub & Google Drive |
+| 2026-12-19 18:16 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/08-memory-management-and-gc.md`, `PROGRESS.md`, `SYNC_LOG.md` | `d185562` / Drive updated | Completed Memory Management & GC mock round (`status: studied`, `confidence: 4/5`) and added practice notes | GitHub & Google Drive |
+| 2026-12-19 20:06 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/09-functions-currying-and-iife.js`, `09-functions-currying-iife-and-strict-mode.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive update | Completed Functions, Currying, IIFE & Strict Mode mock round (`status: studied`, `confidence: 4/5`) and added `fn.length`, multi-arg currying, `arguments`, and strict write demos | GitHub & Google Drive |

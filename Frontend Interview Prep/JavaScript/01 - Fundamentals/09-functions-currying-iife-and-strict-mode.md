@@ -4,10 +4,10 @@ category: 01 - Fundamentals
 type: theory
 priority: critical
 related_code: ./09-functions-currying-and-iife.js
-status: todo
-confidence: 0
+status: studied
+confidence: 4
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-19
 ---
 
 # Functions, Currying, IIFE & Strict Mode
@@ -69,3 +69,10 @@ Key effects of `'use strict'` (enabled automatically inside ES Modules and `clas
    - Parameters are variables listed in the function definition; arguments are the actual values passed at call time.
 3. **Why can't arrow functions be used as constructors?**
    - They lack internal `[[Construct]]` and have no `.prototype` property; their `this` is lexically fixed and cannot bind to a newly created instance.
+
+## Practice Notes (`2026-12-19` — Mock Round: 4/5)
+
+- **`fn.length` Rule**: Only counts parameters **before** the first default parameter (`b = 10`) or rest parameter (`...rest`).
+- **Multi-Arg Infinite Currying**: Collect `...args` per call and reduce (`sumMulti(1)(2, 3)(4)()` -> `10`) instead of accepting only a single parameter `b`.
+- **`arguments` Aliasing**: Modifying `arguments[0]` updates parameter `a` in sloppy mode (without default/rest/destructured params), but stays unlinked in `'use strict'`.
+- **Strict Mode Silent-Failure Prevention**: Assigning to a `writable: false` property is silently ignored in sloppy mode (value stays `10`) but throws `TypeError` in `'use strict'`.
