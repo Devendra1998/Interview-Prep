@@ -38,3 +38,61 @@ function Person(name) {
 const BoundPerson = Person.bind({ name: "Ignored" });
 const p = new BoundPerson("Constructed");
 console.log("new BoundPerson:", p.name); // "Constructed"
+
+// Q4: Inner regular function vs arrow function inside a method
+console.log("\n--- Q4: Inner Regular vs Arrow inside Method ---");
+const nestedObj = {
+  name: "Dev",
+  outer() {
+    console.log("1 (method):", this.name); // "Dev"
+    function inner() {
+      console.log("2 (inner regular):", this?.name); // undefined in strict mode
+    }
+    inner();
+    const innerArrow = () => {
+      console.log("3 (inner arrow):", this.name); // "Dev" (lexical `this` from `outer`)
+    };
+    innerArrow();
+  },
+};
+nestedObj.outer();
+
+// Q5: Double `bind` immutability & arrow `.call()` immunity
+console.log("\n--- Q5: Double bind & Arrow .call() ---");
+function showX() {
+  return this.x;
+}
+const b1 = showX.bind({ x: 10 });
+const b2 = b1.bind({ x: 20 });
+console.log("b2():", b2());                   // 10 (first bind wins permanently)
+console.log("b1.call({x:30}):", b1.call({ x: 30 })); // 10
+
+const arrowSayHi = () => this?.name;
+console.log("arrowSayHi.call({name:'Riya'}):", arrowSayHi.call({ name: "Riya" })); // undefined
+
+// Q6: Constructor explicit return rule + setTimeout `this` fix
+console.log("\n--- Q6: Constructor Explicit Return & setTimeout Fix ---");
+function ReturnObj() {
+  this.name = "A";
+  return { name: "Custom" };
+}
+function ReturnPrimitive() {
+  this.name = "B";
+  return 42;
+}
+console.log("new ReturnObj().name:", new ReturnObj().name);             // "Custom"
+console.log("new ReturnPrimitive().name:", new ReturnPrimitive().name); // "B"
+
+const timerObj = {
+  msg: "Done!",
+  start() {
+    setTimeout(() => console.log("setTimeout arrow fix:", this.msg), 0);
+    setTimeout(
+      function () {
+        console.log("setTimeout bind fix:", this.msg);
+      }.bind(this),
+      0
+    );
+  },
+};
+timerObj.start();

@@ -1,7 +1,7 @@
 ---
 title: Interview Prep Progress Tracker
 last_modified_by: Modified by Laptop
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 # Interview Prep Progress Tracker
@@ -18,7 +18,7 @@ last_updated: 2026-12-18
 | 02 | Hoisting & Temporal Dead Zone | `studied` | 3/5 | Modified by Laptop | [02-hoisting-and-tdz.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/02-hoisting-and-tdz.md) |
 | 03 | Scope, Lexical Env & Closures | `studied` | 3/5 | Modified by Laptop | [03-scope-closures-and-lexical-env.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/03-scope-closures-and-lexical-env.md) |
 | 04 | Data Types, Memory & Coercion | `studied` | 3/5 | Modified by Laptop | [04-data-types-and-type-coercion.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/04-data-types-and-type-coercion.md) |
-| 05 | `this` Keyword & Binding Rules | `todo` | 0/5 | Modified by Laptop | [05-this-keyword-and-binding.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/05-this-keyword-and-binding.md) |
+| 05 | `this` Keyword & Binding Rules | `studied` | 4/5 | Modified by Laptop | [05-this-keyword-and-binding.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/05-this-keyword-and-binding.md) |
 | 06 | Prototypes & Inheritance | `todo` | 0/5 | Modified by Laptop | [06-prototypes-and-inheritance.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/06-prototypes-and-inheritance.md) |
 | 07 | ES6+ Modern Features | `todo` | 0/5 | Modified by Laptop | [07-es6-plus-features.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/07-es6-plus-features.md) |
 | 08 | Memory Management & GC | `todo` | 0/5 | Modified by Laptop | [08-memory-management-and-gc.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/08-memory-management-and-gc.md) |

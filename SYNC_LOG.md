@@ -3,7 +3,7 @@ title: Interview Prep Two-Way Sync Log
 github_repo: https://github.com/Devendra1998/Interview-Prep.git
 github_branch: main
 gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
-last_sync_at: 2026-12-18T20:16:00+05:30
+last_sync_at: 2026-12-19T09:42:00+05:30
 last_modified_by: Modified by Laptop
 sync_status: in-sync
 ---
@@ -56,4 +56,5 @@ This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (P
 | 2026-12-18 17:46 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/01-execution-context-and-stack.js`, `01-execution-context-and-call-stack.md`, `SYNC_LOG.md` | `4313ff8` / `01-...-stack.js` synced to Drive | Added 3 code-round demos (`let`+`function` SyntaxError, `typeof fn === "function"`, sync `try/catch` vs `setTimeout`) | GitHub (`4313ff8`), partial Drive |
 | 2026-12-18 18:10 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/02-hoisting-and-tdz.js`, `02-hoisting-and-tdz.md`, `PROGRESS.md`, `SYNC_LOG.md` | `8cfe904` / Drive updated | Completed Hoisting & TDZ mock round (`status: studied`, `confidence: 3/5`) and added 3 TDZ/hoisting demos | GitHub & Google Drive |
 | 2026-12-18 19:53 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/03-closures-and-scope.js`, `03-scope-closures-and-lexical-env.md`, `PROGRESS.md`, `SYNC_LOG.md` | `b2503ea` / Drive pending | Completed Scope & Closures mock round (`status: studied`, `confidence: 3/5`) and added independent instances, IIFE `var` loop fix, and `once` `this` demos | GitHub (`b2503ea`) |
-| 2026-12-18 20:16 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/04-coercion-and-equality.js`, `04-data-types-and-type-coercion.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive update | Completed Data Types & Coercion mock round (`status: studied`, `confidence: 3/5`) and added `==`, `isNaN`, plain object, and `Number.EPSILON` demos | GitHub & Google Drive |
+| 2026-12-18 20:16 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/04-coercion-and-equality.js`, `04-data-types-and-type-coercion.md`, `PROGRESS.md`, `SYNC_LOG.md` | `37338bf` / Drive updated | Completed Data Types & Coercion mock round (`status: studied`, `confidence: 3/5`) and added `==`, `isNaN`, plain object, and `Number.EPSILON` demos | GitHub & Google Drive |
+| 2026-12-19 09:42 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/05-this-binding.js`, `05-this-keyword-and-binding.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive update | Completed `this` Keyword & Binding mock round (`status: studied`, `confidence: 4/5`) and added nested regular/arrow, double `bind`, `setTimeout` fixes, and constructor return demos | GitHub & Google Drive |

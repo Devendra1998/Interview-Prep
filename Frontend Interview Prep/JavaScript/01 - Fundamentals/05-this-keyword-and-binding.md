@@ -4,10 +4,10 @@ category: 01 - Fundamentals
 type: theory
 priority: critical
 related_code: ./05-this-binding.js
-status: todo
-confidence: 0
+status: studied
+confidence: 4
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-19
 ---
 
 # `this` Keyword & Binding Rules
@@ -43,3 +43,9 @@ For **arrow functions**, `this` is **lexically bound** from the nearest enclosin
 1. **Lost `this` on Method Extraction**: `const fn = obj.method; fn();` falls back to Default Binding!
 2. **Callbacks**: Passing `obj.method` directly to `setTimeout(obj.method, 100)` detaches `obj`. Fix with `obj.method.bind(obj)` or `() => obj.method()`.
 3. **DOM Event Listeners**: In regular function listeners (`el.addEventListener('click', function() {})`), `this` is `el` (`event.currentTarget`); in arrow functions, `this` is the enclosing lexical `this`.
+
+## Practice Notes (`2026-12-19` — Mock Round: 4/5)
+
+- **Nested Regular vs Arrow Inside Method**: Calling a plain `inner()` inside `obj.outer()` still falls back to Default Binding (`undefined` in strict mode), whereas `innerArrow()` lexically inherits `outer()`'s `this` (`obj`).
+- **Double `bind`**: `fn.bind(a).bind(b)` or `fn.bind(a).call(b)` stays permanently bound to `a` (only `new` overrides `bind`).
+- **Constructor `return` Rule**: Returning a non-null object from a constructor overrides `this` with that object; returning a primitive or `null` is ignored (`new` returns the newly created `this`).
