@@ -24,7 +24,7 @@ last_updated: 2026-12-20
 | 08 | Memory Management & GC | `studied` | 4/5 | Modified by Laptop | [08-memory-management-and-gc.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/08-memory-management-and-gc.md) |
 | 09 | Functions, Currying, IIFE & Strict Mode | `studied` | 4/5 | Modified by Laptop | [09-functions-currying-iife-and-strict-mode.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/09-functions-currying-iife-and-strict-mode.md) |
 | 10 | Objects, Copying & Descriptors | `studied` | 3/5 | Modified by Laptop | [10-objects-copying-descriptors-and-immutability.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/10-objects-copying-descriptors-and-immutability.md) |
-| 11 | Error Handling, Operators & Gotchas | `todo` | 0/5 | Modified by Laptop | [11-error-handling-operators-and-gotchas.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/11-error-handling-operators-and-gotchas.md) |
+| 11 | Error Handling, Operators & Gotchas | `studied` | 4/5 | Modified by Laptop | [11-error-handling-operators-and-gotchas.md](./Frontend%20Interview%20Prep/JavaScript/01%20-%20Fundamentals/11-error-handling-operators-and-gotchas.md) |
 
 ## Upcoming JavaScript Modules
 

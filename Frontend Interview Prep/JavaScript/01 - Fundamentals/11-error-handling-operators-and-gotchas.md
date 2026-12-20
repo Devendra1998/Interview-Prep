@@ -4,10 +4,10 @@ category: 01 - Fundamentals
 type: theory
 priority: high
 related_code: ./11-error-handling-and-loops.js
-status: todo
-confidence: 0
+status: studied
+confidence: 4
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-20
 ---
 
 # Error Handling, Operators & Control Flow Gotchas
@@ -61,3 +61,10 @@ last_practiced: null
    - `forEach` does not await the Promise returned by an `async` callback; use `for...of` for sequential awaits or `Promise.all(arr.map(...))` for concurrent awaits.
 3. **Why is `typeof null` an `"object"`, and how do you reliably check for an Array or plain object?**
    - Check arrays with `Array.isArray(val)` and `null` explicitly with `val === null`.
+
+## Practice Notes (`2026-12-20` — Mock Round: 3.5/5)
+
+- **`try / finally` Snapshot**: `try { return count; } finally { count++; }` returns the pre-increment snapshot (`0`) unless `finally` itself has a `return`.
+- **Error Suppression Warning**: A `return` inside `finally` suppresses/overrides any `throw` from `try` or `catch`.
+- **`??` Mixing Rule**: Mixing `??` with `||` or `&&` without parentheses throws a parse-time `SyntaxError`.
+- **Sparse Arrays**: `forEach` skips empty slots (`[10, , 30]` -> `10, 30`), whereas `for...of` yields `undefined` for empty slots (`10, undefined, 30`).

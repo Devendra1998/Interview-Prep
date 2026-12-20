@@ -43,3 +43,45 @@ console.log("\n--- Q3: delete on Array ---");
 const items = [10, 20, 30];
 delete items[1];
 console.log("After delete items[1]:", items, "| length:", items.length, "| 1 in items:", 1 in items);
+
+// Q4: `try / finally` return snapshot vs `finally` swallowing thrown errors
+console.log("\n--- Q4: try/finally Snapshot & Error Swallowing ---");
+function getCountSnapshot() {
+  let count = 0;
+  try {
+    return count; // evaluates & saves 0 before finally runs
+  } finally {
+    count++;
+  }
+}
+console.log("getCountSnapshot():", getCountSnapshot()); // 0
+
+function finallySwallowsError() {
+  try {
+    throw new Error("Boom!");
+  } finally {
+    return "Recovered"; // suppresses the thrown error!
+  }
+}
+console.log("finallySwallowsError():", finallySwallowsError()); // "Recovered"
+
+// Q5: `??` mixed with `||` (SyntaxError) & Comma operator
+console.log("\n--- Q5: ?? Precedence Trap & Comma Operator ---");
+try {
+  new Function('return null || undefined ?? "fallback";');
+} catch (err) {
+  console.log("Unparenthesized || with ?? error:", err.name); // SyntaxError
+}
+console.log("Parenthesized (null || undefined) ?? 'fallback':", (null || undefined) ?? "fallback"); // "fallback"
+const commaVal = (1, 2, 3);
+console.log("Comma operator (1, 2, 3):", commaVal); // 3
+
+// Q6: Sparse array in `forEach` vs `for...of`
+console.log("\n--- Q6: Sparse Array (forEach vs for...of) ---");
+const sparse = [10, , 30];
+const seenForEach = [];
+sparse.forEach((v) => seenForEach.push(v));
+const seenForOf = [];
+for (const v of sparse) seenForOf.push(v);
+console.log("forEach skips holes:", seenForEach); // [10, 30]
+console.log("for...of visits holes as undefined:", seenForOf); // [10, undefined, 30]
