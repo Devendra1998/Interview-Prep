@@ -4,10 +4,10 @@ category: 01 - Fundamentals
 type: theory
 priority: high
 related_code: ./10-objects-copy-and-descriptors.js
-status: todo
-confidence: 0
+status: studied
+confidence: 3
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-20
 ---
 
 # Objects, Copying, Property Descriptors & Immutability
@@ -60,3 +60,10 @@ Every object property has a descriptor with either **data** attributes or **acce
    - `class` prototype methods have `enumerable: false` by default, so `Object.keys(ClassName.prototype)` does not list them.
 3. **Why does `JSON.stringify` drop certain fields?**
    - JSON format only supports strings, numbers, booleans, `null`, arrays, and plain objects — not `undefined`, functions, `Symbol`, or `BigInt`.
+
+## Practice Notes (`2026-12-20` — Mock Round: 3/5)
+
+- **`structuredClone` Edge Cases**: Throws `DataCloneError` on functions, DOM nodes, or `Symbol` *values*, whereas `Symbol` *keys* on an object are silently skipped.
+- **`Object.seal` vs `Object.freeze`**: `seal` prevents adding/deleting properties but **allows modifying existing `writable` values**; `freeze` blocks modifying values too.
+- **`Object.defineProperty` Defaults**: Missing flags default to `false` (`enumerable: false`, `writable: false`, `configurable: false`). If `writable: false` and `configurable: true`, direct assignment fails (`TypeError` in strict) while `Object.defineProperty` or `delete` still succeeds.
+- **Descriptor Conflict & `deepFreeze`**: Mixing `value`/`writable` with `get`/`set` throws `TypeError`. Implement `deepFreeze` by recursing over `Reflect.ownKeys(obj)` before calling `Object.freeze(obj)`.

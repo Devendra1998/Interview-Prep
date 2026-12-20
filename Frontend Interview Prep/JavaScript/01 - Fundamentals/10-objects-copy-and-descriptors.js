@@ -48,3 +48,50 @@ Object.defineProperty(account, "secretPin", {
 });
 console.log("Object.keys(account):", Object.keys(account)); // ["id"]
 console.log("Object.getOwnPropertyNames:", Object.getOwnPropertyNames(account)); // ["id", "secretPin"]
+
+// Q4: `structuredClone` DataCloneError (function / symbol value) vs `Object.seal`
+console.log("\n--- Q4: structuredClone Limits & Object.seal ---");
+try {
+  structuredClone({ fn: () => "hi" });
+} catch (err) {
+  console.log("structuredClone(fn) error:", err.name); // DataCloneError
+}
+const symKeyObj = { name: "Dev", [Symbol("id")]: 1 };
+console.log("structuredClone skips Symbol key:", Object.getOwnPropertySymbols(structuredClone(symKeyObj))); // []
+
+const sealed = Object.seal({ x: 1 });
+sealed.x = 2; // allowed on writable existing property!
+console.log("Object.seal modified x:", sealed.x); // 2
+
+// Q5: `defineProperty` defaults, `configurable: true` override, & accessor+value TypeError
+console.log("\n--- Q5: Descriptor Rules & Conflicts ---");
+const roleObj = {};
+Object.defineProperty(roleObj, "role", { value: "admin" }); // writable/enumerable/configurable default to false
+console.log("Object.keys(roleObj):", Object.keys(roleObj)); // []
+
+const cfgProp = {};
+Object.defineProperty(cfgProp, "x", { value: 10, writable: false, configurable: true });
+Object.defineProperty(cfgProp, "x", { value: 20 }); // allowed because configurable: true
+console.log("Reconfigured x via defineProperty:", cfgProp.x); // 20
+
+try {
+  Object.defineProperty({}, "bad", { value: 1, get() { return 2; } });
+} catch (err) {
+  console.log("value + get conflict:", err.name); // TypeError
+}
+
+// Q6: `deepFreeze(obj)` utility
+console.log("\n--- Q6: deepFreeze(obj) ---");
+function deepFreeze(obj) {
+  if (obj === null || typeof obj !== "object") return obj;
+  for (const key of Reflect.ownKeys(obj)) {
+    deepFreeze(obj[key]);
+  }
+  return Object.freeze(obj);
+}
+const deepCfg = deepFreeze({ nested: { mode: "dark" } });
+try {
+  deepCfg.nested.mode = "light";
+} catch (err) {
+  console.log("deepFreeze blocks nested edit:", err.name); // TypeError
+}
