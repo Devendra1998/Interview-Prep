@@ -3,7 +3,7 @@ title: Interview Prep Two-Way Sync Log
 github_repo: https://github.com/Devendra1998/Interview-Prep.git
 github_branch: main
 gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
-last_sync_at: 2026-12-20T18:38:00+05:30
+last_sync_at: 2026-12-20T18:41:00+05:30
 last_modified_by: Modified by Laptop
 sync_status: in-sync
 ---
@@ -63,4 +63,5 @@ This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (P
 | 2026-12-19 18:16 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/08-memory-management-and-gc.md`, `PROGRESS.md`, `SYNC_LOG.md` | `d185562` / Drive updated | Completed Memory Management & GC mock round (`status: studied`, `confidence: 4/5`) and added practice notes | GitHub & Google Drive |
 | 2026-12-19 20:06 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/09-functions-currying-and-iife.js`, `09-functions-currying-iife-and-strict-mode.md`, `PROGRESS.md`, `SYNC_LOG.md` | `8c336da` / Drive updated | Completed Functions, Currying, IIFE & Strict Mode mock round (`status: studied`, `confidence: 4/5`) and added `fn.length`, multi-arg currying, `arguments`, and strict write demos | GitHub & Google Drive |
 | 2026-12-20 18:15 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/10-objects-copy-and-descriptors.js`, `10-objects-copying-descriptors-and-immutability.md`, `PROGRESS.md`, `SYNC_LOG.md` | `f9beda8` / Drive pending | Completed Objects, Copying & Descriptors mock round (`status: studied`, `confidence: 3/5`) and added `structuredClone`, `seal`, descriptor conflicts, and `deepFreeze` demos | GitHub (`f9beda8`) |
-| 2026-12-20 18:38 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/11-error-handling-and-loops.js`, `11-error-handling-operators-and-gotchas.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive update | Completed Error Handling & Control Flow mock round (`status: studied`, `confidence: 4/5`; 11/11 Fundamentals done!) and added `try/finally`, `??` mixing, and sparse array demos | GitHub & Google Drive |
+| 2026-12-20 18:38 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/11-error-handling-and-loops.js`, `11-error-handling-operators-and-gotchas.md`, `PROGRESS.md`, `SYNC_LOG.md` | `77cf9d8` / Drive pending | Completed Error Handling & Control Flow mock round (`status: studied`, `confidence: 4/5`; 11/11 Fundamentals done!) and added `try/finally`, `??` mixing, and sparse array demos | GitHub (`77cf9d8`) |
+| 2026-12-20 18:41 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/*` (11 files), `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive upload | Created `02 - Async JavaScript` (`README.md`, 5 `.md` guides, 5 verified `.js` files) and updated `PROGRESS.md` | GitHub & Google Drive |
