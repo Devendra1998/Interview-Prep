@@ -4,10 +4,10 @@ category: 02 - Async JavaScript
 type: theory
 priority: critical
 related_code: ./01-event-loop-order.js
-status: todo
-confidence: 0
+status: studied
+confidence: 3
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-21
 ---
 
 # Event Loop, Microtasks & Macrotasks
@@ -46,3 +46,10 @@ JavaScript runs single-threaded on one **Call Stack**. Asynchronous work is dele
    - Promise `.then` handlers enter the Microtask Queue, which is drained completely after the Call Stack clears before any Macrotask (`setTimeout`) is picked.
 2. **Where does `requestAnimationFrame` run?**
    - Right before the browser's layout/paint step in a rendering frame (after microtasks, typically aligned with display refresh rate ~16.6ms at 60Hz).
+
+## Practice Notes (`2026-12-21` — Mock Round: 2.5/5)
+
+- **`new Promise` Executor**: Everything inside `new Promise((resolve) => { ... })` runs **synchronously**; only `.then`/`.catch`/`.finally` handlers are queued as microtasks.
+- **`async` Function Before `await`**: Code inside an `async` function executes **synchronously** until the first `await`; everything after `await` resumes as a microtask.
+- **Browser `requestAnimationFrame`**: Runs **after** the Microtask Queue is completely drained and right before layout/paint (not before microtasks).
+- **Node Priority**: `process.nextTick` drains before Promise microtasks (`Promise.then` / `await`).
