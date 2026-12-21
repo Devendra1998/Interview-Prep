@@ -4,10 +4,10 @@ category: 02 - Async JavaScript
 type: theory
 priority: critical
 related_code: ./03-promises-and-combinators.js
-status: todo
-confidence: 0
+status: studied
+confidence: 4
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-21
 ---
 
 # Promises & Combinators
@@ -48,3 +48,10 @@ A `Promise` represents the eventual completion or failure of an asynchronous ope
    - `Promise.any([])` -> rejects immediately with `AggregateError`.
 3. **Does `Promise.all` cancel the remaining promises if one fails?**
    - No! It stops waiting and rejects immediately, while already-started async work continues unless explicitly cancelled via `AbortController`.
+
+## Practice Notes (`2026-12-21` — Mock Round: 4/5)
+
+- **`.finally()` Return vs `throw`**: Returning a plain value inside `.finally()` is ignored (upstream value passes through unchanged), whereas throwing inside `.finally()` rejects the chain.
+- **`.then(fn, errFn)` vs `.then(fn).catch(errFn)`**: The `errFn` second argument in `.then(fn, errFn)` handles only upstream rejections, NOT errors thrown inside `fn` itself — always prefer `.then(fn).catch(errFn)`.
+- **`Promise.all` Input Order**: Output array always preserves the **input** order (`["A", "B"]`), even if the second promise finishes earlier.
+- **`AggregateError.errors`**: When all promises in `Promise.any` reject (or `[]` is passed), `err` is an `AggregateError` and individual reasons live on `err.errors`.

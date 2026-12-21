@@ -45,4 +45,36 @@ const delayVal = (val, ms, shouldReject = false) =>
 
   const anyWinner = await Promise.any([fastFail, fastWin, slowWin]);
   console.log("Promise.any first fulfillment:", anyWinner);
+
+  // Q3: `.finally()` passthrough vs throw + `.then(fn, err)` vs `.then(fn).catch(err)`
+  console.log("\n--- Q3: finally Rules & .then(fn, err) Trap ---");
+  const kept = await Promise.resolve("OK").finally(() => "Ignored?");
+  console.log("finally passthrough:", kept); // "OK"
+
+  await Promise.resolve("OK")
+    .finally(() => {
+      throw new Error("Fail in finally");
+    })
+    .catch((err) => console.log("finally throw caught:", err.message));
+
+  await Promise.resolve("data")
+    .then(
+      () => {
+        throw new Error("Crash in then");
+      },
+      (err) => console.log("Case A errFn (won't run):", err.message)
+    )
+    .catch((err) => console.log("Case A escaped to outer catch:", err.message));
+
+  // Q4: Input-order preservation, empty `[]`, & `AggregateError.errors`
+  console.log("\n--- Q4: Input Order, Empty [] & AggregateError.errors ---");
+  const ordered = await Promise.all([delayVal("A", 25), delayVal("B", 5)]);
+  console.log("Promise.all preserves input order:", ordered); // ["A", "B"]
+  console.log("Promise.all([]):", await Promise.all([]));     // []
+
+  try {
+    await Promise.any([Promise.reject("e1"), Promise.reject("e2")]);
+  } catch (err) {
+    console.log("Promise.any all rejected:", err.name, "| errors:", err.errors);
+  }
 })();

@@ -3,7 +3,7 @@ title: Interview Prep Two-Way Sync Log
 github_repo: https://github.com/Devendra1998/Interview-Prep.git
 github_branch: main
 gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
-last_sync_at: 2026-12-21T14:05:00+05:30
+last_sync_at: 2026-12-21T14:40:00+05:30
 last_modified_by: Modified by Laptop
 sync_status: in-sync
 ---
@@ -66,4 +66,5 @@ This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (P
 | 2026-12-20 18:38 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/01 - Fundamentals/11-error-handling-and-loops.js`, `11-error-handling-operators-and-gotchas.md`, `PROGRESS.md`, `SYNC_LOG.md` | `77cf9d8` / Drive pending | Completed Error Handling & Control Flow mock round (`status: studied`, `confidence: 4/5`; 11/11 Fundamentals done!) and added `try/finally`, `??` mixing, and sparse array demos | GitHub (`77cf9d8`) |
 | 2026-12-20 18:41 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/*` (11 files), `PROGRESS.md`, `SYNC_LOG.md` | `e46fc2b` / Drive pending | Created `02 - Async JavaScript` (`README.md`, 5 `.md` guides, 5 verified `.js` files) and updated `PROGRESS.md` | GitHub (`e46fc2b`) |
 | 2026-12-21 10:55 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/01-event-loop-order.js`, `01-event-loop-microtasks-macrotasks.md`, `PROGRESS.md`, `SYNC_LOG.md` | `e2725f6` / Drive pending | Completed Event Loop mock round (`status: studied`, `confidence: 3/5`) and added Promise executor, `async/await`, and `process.nextTick` demos | GitHub (`e2725f6`) |
-| 2026-12-21 14:05 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/02-callbacks-pattern.js`, `02-callbacks-and-inversion-of-control.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive sync | Completed Callbacks & IoC mock round (`status: studied`, `confidence: 4/5`) and added `promisify` `this` binding and single-settlement demos | GitHub & Google Drive |
+| 2026-12-21 14:05 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/02-callbacks-pattern.js`, `02-callbacks-and-inversion-of-control.md`, `PROGRESS.md`, `SYNC_LOG.md` | `c748f33` / partial Drive | Completed Callbacks & IoC mock round (`status: studied`, `confidence: 4/5`) and added `promisify` `this` binding and single-settlement demos | GitHub (`c748f33`) |
+| 2026-12-21 14:40 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/03-promises-and-combinators.js`, `03-promises-and-combinators.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive sync | Completed Promises & Combinators mock round (`status: studied`, `confidence: 4/5`) and added `finally`, `.then(fn,err)`, input order, and `AggregateError.errors` demos | GitHub & Google Drive |
