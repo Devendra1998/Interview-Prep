@@ -4,10 +4,10 @@ category: 02 - Async JavaScript
 type: theory
 priority: high
 related_code: ./02-callbacks-pattern.js
-status: todo
-confidence: 0
+status: studied
+confidence: 4
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-21
 ---
 
 # Callbacks & Inversion of Control
@@ -46,3 +46,10 @@ readData(input, (err, data) => {
    - Giving a third party control to invoke your callback risks duplicate calls or missed calls; Promises invert control back to the caller because a Promise settles only once and guarantees microtask notification.
 2. **Are all callbacks asynchronous?**
    - No! Callbacks passed to `Array.prototype.map`, `filter`, `sort`, and `new Promise(executor)` run **synchronously**.
+
+## Practice Notes (`2026-12-21` — Mock Round: 3.5/5)
+
+- **IoC & Single Settlement**: A Promise resolves/rejects **at most once**, preventing third-party utilities from accidentally charging or triggering logic multiple times.
+- **Zalgo / Mixed Sync-Async Trap**: A callback function should always be consistently sync or consistently async; mixing both breaks caller initialization order assumptions.
+- **`promisify` `this` Context**: Invoke the wrapped function with `fn.call(this, ...args, cb)` inside `promisify` so object methods preserve `this`.
+- **Async Callback `throw`**: An outer `try/catch` cannot catch `throw err` inside an async callback because the `try` block has already popped off the Call Stack.
