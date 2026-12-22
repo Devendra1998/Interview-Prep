@@ -4,10 +4,10 @@ category: 02 - Async JavaScript
 type: theory
 priority: critical
 related_code: ./04-async-await-patterns.js
-status: todo
-confidence: 0
+status: studied
+confidence: 4
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-22
 ---
 
 # `async` / `await` & Error Handling
@@ -45,3 +45,10 @@ last_practiced: null
    - No. It pauses only the enclosing `async` function and pops its frame off the Call Stack so other synchronous code and events continue running.
 2. **Why does `async` inside `Array.prototype.forEach` fail to run sequentially?**
    - `forEach` ignores the Promise returned by each callback and does not `await` it; use `for...of` for sequential execution or `Promise.all(items.map(...))` for parallel execution.
+
+## Practice Notes (`2026-12-22` — Mock Round: 4.5/5)
+
+- **Concurrent Start Without `Promise.all`**: Calling `const pA = fnA(); const pB = fnB();` starts both immediately, so `await pA; await pB;` completes in `max(T_A, T_B)` (~300ms) rather than `T_A + T_B` (~600ms) — though `Promise.all` is safer for fail-fast unhandled rejections.
+- **`async` Function Always Returns a Promise**: Unawaited `getNum()` prints `Promise { 42 }` synchronously; `await 42` yields one microtask tick before resuming.
+- **`return promise` Outside vs Inside `try/catch`**: Outside `try/catch`, `return promise` is fine (avoids extra wrapping); inside `try/catch`, always use `return await promise` so local `catch` intercepts rejections.
+- **Top-Level `await`**: Supported only in **ES Modules (ESM)** (ES2022+), not in synchronous CommonJS (`require`).

@@ -1,7 +1,7 @@
 ---
 title: Interview Prep Progress Tracker
 last_modified_by: Modified by Laptop
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 ---
 
 # Interview Prep Progress Tracker
@@ -35,7 +35,7 @@ last_updated: 2026-12-21
 | 01 | Event Loop, Microtasks & Macrotasks | `studied` | 3/5 | Modified by Laptop | [01-event-loop-microtasks-macrotasks.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/01-event-loop-microtasks-macrotasks.md) |
 | 02 | Callbacks & Inversion of Control | `studied` | 4/5 | Modified by Laptop | [02-callbacks-and-inversion-of-control.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/02-callbacks-and-inversion-of-control.md) |
 | 03 | Promises & Combinators | `studied` | 4/5 | Modified by Laptop | [03-promises-and-combinators.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/03-promises-and-combinators.md) |
-| 04 | `async` / `await` & Error Handling | `todo` | 0/5 | Modified by Laptop | [04-async-await-and-error-handling.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/04-async-await-and-error-handling.md) |
+| 04 | `async` / `await` & Error Handling | `studied` | 4/5 | Modified by Laptop | [04-async-await-and-error-handling.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/04-async-await-and-error-handling.md) |
 | 05 | Concurrency, Cancellation & Retry | `todo` | 0/5 | Modified by Laptop | [05-concurrency-cancellation-and-retry.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/05-concurrency-cancellation-and-retry.md) |
 
 ## Remaining Upcoming JavaScript Modules
