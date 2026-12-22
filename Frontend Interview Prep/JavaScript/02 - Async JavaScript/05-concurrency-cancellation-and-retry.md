@@ -4,10 +4,10 @@ category: 02 - Async JavaScript
 type: theory
 priority: high
 related_code: ./05-concurrency-and-retry.js
-status: todo
-confidence: 0
+status: studied
+confidence: 4
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-22
 ---
 
 # Concurrency, Cancellation & Retry Patterns
@@ -47,3 +47,10 @@ last_practiced: null
    - Pass `signal: AbortSignal.timeout(5000)` (or pair `AbortController` with `setTimeout(() => controller.abort(), 5000)` and clear the timer in `finally`).
 2. **When would you use Web Workers instead of Promises/`async`?**
    - Promises/`async` help with **I/O concurrency** on the main thread; **Web Workers** run **CPU-heavy work** (image processing, large parsing) on a separate OS thread so the UI doesn't freeze.
+
+## Practice Notes (`2026-12-22` — Mock Round: 3.75/5)
+
+- **Lazy Tasks in Concurrency Pool**: Pass thunk functions `() => fetch(u)` instead of eager `[fetch(u)]` Promises so tasks do not start before a worker picks them up.
+- **Single-Thread `nextIdx++` Safety**: Inside `runWithConcurrency`, `worker()` is an `async` coroutine on the **single JS main thread** (not a separate OS thread); because `const idx = nextIdx++;` has no `await`, two workers never read the same index.
+- **`AbortSignal.timeout(ms)` & `finally` Cleanup**: Manual `AbortController` + `setTimeout` must call `clearTimeout` in `finally` so successful fast requests don't leave timers hanging; `AbortSignal.timeout(ms)` handles this natively.
+- **4xx Non-Retryable Errors**: Never retry client errors like `400` or `401` — only retry transient network/timeout or `5xx`/`429` failures.

@@ -36,11 +36,21 @@ last_updated: 2026-12-22
 | 02 | Callbacks & Inversion of Control | `studied` | 4/5 | Modified by Laptop | [02-callbacks-and-inversion-of-control.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/02-callbacks-and-inversion-of-control.md) |
 | 03 | Promises & Combinators | `studied` | 4/5 | Modified by Laptop | [03-promises-and-combinators.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/03-promises-and-combinators.md) |
 | 04 | `async` / `await` & Error Handling | `studied` | 4/5 | Modified by Laptop | [04-async-await-and-error-handling.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/04-async-await-and-error-handling.md) |
-| 05 | Concurrency, Cancellation & Retry | `todo` | 0/5 | Modified by Laptop | [05-concurrency-cancellation-and-retry.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/05-concurrency-cancellation-and-retry.md) |
+| 05 | Concurrency, Cancellation & Retry | `studied` | 4/5 | Modified by Laptop | [05-concurrency-cancellation-and-retry.md](./Frontend%20Interview%20Prep/JavaScript/02%20-%20Async%20JavaScript/05-concurrency-cancellation-and-retry.md) |
+
+### 03 - Coding & Polyfills
+
+| # | Topic | Status | Confidence (1-5) | Last Modified By | File |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Function Polyfills (`call`, `apply`, `bind`, `memoize`) | `todo` | 0/5 | Modified by Laptop | [01-function-polyfills.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/01-function-polyfills.md) |
+| 02 | Array Polyfills (`map`, `filter`, `reduce`, `flat`) | `todo` | 0/5 | Modified by Laptop | [02-array-polyfills.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/02-array-polyfills.md) |
+| 03 | Promise Combinator Polyfills | `todo` | 0/5 | Modified by Laptop | [03-promise-combinator-polyfills.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/03-promise-combinator-polyfills.md) |
+| 04 | Rate Limiting (`debounce` & `throttle`) | `todo` | 0/5 | Modified by Laptop | [04-debounce-and-throttle.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/04-debounce-and-throttle.md) |
+| 05 | Deep Utilities (`deepClone`, `deepEqual`, `flattenObject`) | `todo` | 0/5 | Modified by Laptop | [05-deep-clone-equal-flatten.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/05-deep-clone-equal-flatten.md) |
+| 06 | Classic JS Systems (`EventEmitter` & `LRU Cache`) | `todo` | 0/5 | Modified by Laptop | [06-event-emitter-and-lru-cache.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/06-event-emitter-and-lru-cache.md) |
 
 ## Remaining Upcoming JavaScript Modules
 
-- [ ] `03 - Coding & Polyfills`
 - [ ] `04 - Browser APIs & DOM`
 - [ ] `05 - Machine Coding`
 - [ ] `06 - Architecture & Internals`

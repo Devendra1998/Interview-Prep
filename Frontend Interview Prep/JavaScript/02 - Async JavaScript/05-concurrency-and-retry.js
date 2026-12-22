@@ -73,4 +73,47 @@ function cancellableTask(ms, signal) {
   } catch (err) {
     console.log("Cancelled:", err.name, "-", err.message);
   }
+
+  // Q4: Timeout with `AbortSignal.timeout` + `finally` `clearTimeout` pattern
+  console.log("\n--- Q4: AbortSignal.timeout & finally Cleanup ---");
+  try {
+    await cancellableTask(100, AbortSignal.timeout(15));
+  } catch (err) {
+    console.log("Timed out via AbortSignal.timeout:", err.name); // TimeoutError or AbortError
+  }
+
+  // Q5: UI Stale-Request Race Condition Guard (`latestId`)
+  console.log("\n--- Q5: Search Race Condition Guard ---");
+  let latestId = 0;
+  let uiResult = "";
+  async function searchQuery(query, delayMs) {
+    const id = ++latestId;
+    const res = await new Promise((r) => setTimeout(() => r(`results:${query}`), delayMs));
+    if (id === latestId) uiResult = res; // ignore stale responses
+  }
+  await Promise.all([searchQuery("re", 35), searchQuery("react", 10)]);
+  console.log("Final UI result (ignores stale 're'):", uiResult); // "results:react"
+
+  // Q6: Skip retry on non-retryable 4xx client errors
+  console.log("\n--- Q6: Non-Retryable 4xx Guard ---");
+  let authAttempts = 0;
+  async function retryTransientOnly(fn, retries = 3) {
+    for (let i = 0; i <= retries; i++) {
+      try {
+        return await fn();
+      } catch (err) {
+        if (err.status >= 400 && err.status < 500) throw err; // do not retry 4xx!
+        if (i === retries) throw err;
+        await new Promise((r) => setTimeout(r, 10 * 2 ** i));
+      }
+    }
+  }
+  try {
+    await retryTransientOnly(async () => {
+      authAttempts++;
+      throw Object.assign(new Error("Unauthorized"), { status: 401 });
+    });
+  } catch (err) {
+    console.log("401 stopped immediately after attempts:", authAttempts, "|", err.message);
+  }
 })();
