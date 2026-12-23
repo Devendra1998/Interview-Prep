@@ -3,7 +3,7 @@ title: Interview Prep Two-Way Sync Log
 github_repo: https://github.com/Devendra1998/Interview-Prep.git
 github_branch: main
 gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
-last_sync_at: 2026-12-22T12:00:00+05:30
+last_sync_at: 2026-12-23T17:32:00+05:30
 last_modified_by: Modified by Laptop
 sync_status: in-sync
 ---
@@ -69,4 +69,5 @@ This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (P
 | 2026-12-21 14:05 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/02-callbacks-pattern.js`, `02-callbacks-and-inversion-of-control.md`, `PROGRESS.md`, `SYNC_LOG.md` | `c748f33` / partial Drive | Completed Callbacks & IoC mock round (`status: studied`, `confidence: 4/5`) and added `promisify` `this` binding and single-settlement demos | GitHub (`c748f33`) |
 | 2026-12-21 14:40 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/03-promises-and-combinators.js`, `03-promises-and-combinators.md`, `PROGRESS.md`, `SYNC_LOG.md` | `72b37bd` / Drive (`01`–`03` synced) | Completed Promises & Combinators mock round (`status: studied`, `confidence: 4/5`) and added `finally`, `.then(fn,err)`, input order, and `AggregateError.errors` demos | GitHub & Google Drive |
 | 2026-12-22 08:55 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/04-async-await-patterns.js`, `04-async-await-and-error-handling.md`, `PROGRESS.md`, `SYNC_LOG.md` | `d4351a2` / Drive synced | Completed `async`/`await` mock round (`status: studied`, `confidence: 4/5`) and added concurrent start, `await 42`, and `forEach` vs `for...of` demos | GitHub & Google Drive |
-| 2026-12-22 12:00 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/05-concurrency-*`, `03 - Coding & Polyfills/*` (13 files), `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive sync | Completed Topic 05 (`02 - Async JavaScript` 5/5!) and created `03 - Coding & Polyfills` (6 `.md` + 6 verified `.js` + `README.md`) | GitHub & Google Drive |
+| 2026-12-22 12:00 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/02 - Async JavaScript/05-concurrency-*`, `03 - Coding & Polyfills/*` (13 files), `PROGRESS.md`, `SYNC_LOG.md` | `7722172` / Drive synced | Completed Topic 05 (`02 - Async JavaScript` 5/5!) and created `03 - Coding & Polyfills` (6 `.md` + 6 verified `.js` + `README.md`) | GitHub & Google Drive |
+| 2026-12-23 17:32 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/03 - Coding & Polyfills/01-function-polyfills.js`, `01-function-polyfills.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive sync | Completed Function Polyfills mock round (`status: studied`, `confidence: 4/5`) and added callable guards and edge-case tests | GitHub & Google Drive |

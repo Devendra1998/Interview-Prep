@@ -5,6 +5,9 @@
 "use strict";
 
 Function.prototype.myCall = function (ctx, ...args) {
+  if (typeof this !== "function") {
+    throw new TypeError(`${this} is not callable`);
+  }
   const target = ctx == null ? globalThis : Object(ctx);
   const sym = Symbol("fn");
   target[sym] = this;
@@ -16,6 +19,9 @@ Function.prototype.myCall = function (ctx, ...args) {
 };
 
 Function.prototype.myApply = function (ctx, args = []) {
+  if (typeof this !== "function") {
+    throw new TypeError(`${this} is not callable`);
+  }
   if (args != null && typeof args[Symbol.iterator] !== "function") {
     throw new TypeError("CreateListFromArrayLike called on non-object");
   }
@@ -30,6 +36,9 @@ Function.prototype.myApply = function (ctx, args = []) {
 };
 
 Function.prototype.myBind = function (ctx, ...presetArgs) {
+  if (typeof this !== "function") {
+    throw new TypeError(`${this} is not callable`);
+  }
   const fn = this;
   function bound(...callArgs) {
     const isNew = this instanceof bound;
@@ -79,3 +88,13 @@ const slowSquare = memoize((n) => {
   return n * n;
 });
 console.log("memoize 5:", slowSquare(5), slowSquare(5), "| calls:", computeCount);
+
+// Edge-case tests: `myApply` with `null` args, arrow `.myBind`, non-callable guard
+console.log("myApply(dev, null):", (() => intro.myApply(dev, null))());
+const arrowBound = (() => 99).myBind(dev);
+console.log("arrow .myBind():", arrowBound());
+try {
+  Function.prototype.myCall.call({}, dev);
+} catch (err) {
+  console.log("non-callable guard:", err.name, "-", err.message);
+}
