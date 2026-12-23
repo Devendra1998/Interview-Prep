@@ -6,7 +6,7 @@
 
 function promiseAll(iterable) {
   return new Promise((resolve, reject) => {
-    const items = Array.from(iterable);
+    const items = [...iterable];
     if (items.length === 0) return resolve([]);
     const results = new Array(items.length);
     let remaining = items.length;
@@ -22,7 +22,7 @@ function promiseAll(iterable) {
 
 function promiseAllSettled(iterable) {
   return new Promise((resolve) => {
-    const items = Array.from(iterable);
+    const items = [...iterable];
     if (items.length === 0) return resolve([]);
     const results = new Array(items.length);
     let remaining = items.length;
@@ -42,6 +42,16 @@ function promiseAllSettled(iterable) {
   });
 }
 
+const promiseAllSettledViaAll = (iterable) =>
+  Promise.all(
+    [...iterable].map((item) =>
+      Promise.resolve(item).then(
+        (value) => ({ status: "fulfilled", value }),
+        (reason) => ({ status: "rejected", reason })
+      )
+    )
+  );
+
 function promiseRace(iterable) {
   return new Promise((resolve, reject) => {
     for (const item of iterable) {
@@ -52,7 +62,7 @@ function promiseRace(iterable) {
 
 function promiseAny(iterable) {
   return new Promise((resolve, reject) => {
-    const items = Array.from(iterable);
+    const items = [...iterable];
     if (items.length === 0) {
       return reject(new AggregateError([], "All promises were rejected"));
     }
@@ -80,8 +90,14 @@ const delay = (v, ms, fail = false) =>
   console.log("promiseRace:", await promiseRace([delay("slow", 30), delay("fast", 5)]));
   console.log("promiseAny:", await promiseAny([delay("e1", 5, true), delay("win", 15)]));
   try {
-    await promiseAny([Promise.reject("e1"), Promise.reject("e2")]);
+    await promiseAny([delay("slow-err", 25, true), delay("fast-err", 5, true)]);
   } catch (err) {
-    console.log("promiseAny all fail:", err.name, err.errors);
+    console.log("promiseAny all fail (input order):", err.name, err.errors);
+  }
+  console.log("promiseAllSettledViaAll:", await promiseAllSettledViaAll([Promise.resolve(1), Promise.reject("x")]));
+  try {
+    await promiseAll(123);
+  } catch (err) {
+    console.log("promiseAll(123) rejected:", err.name);
   }
 })();

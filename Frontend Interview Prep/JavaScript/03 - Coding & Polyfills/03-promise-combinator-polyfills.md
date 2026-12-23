@@ -4,10 +4,10 @@ category: 03 - Coding & Polyfills
 type: coding
 priority: critical
 related_code: ./03-promise-combinator-polyfills.js
-status: todo
-confidence: 0
+status: studied
+confidence: 3
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-23
 ---
 
 # Promise Combinator Polyfills (`all`, `allSettled`, `race`, `any`)
@@ -26,3 +26,10 @@ last_practiced: null
 | `promiseAllSettled` | `resolve([])` immediately | Never rejects; records `{ status: "fulfilled", value }` or `{ status: "rejected", reason }` |
 | `promiseRace` | Stays `pending` forever | First `Promise.resolve(item)` to fulfill or reject settles the outer Promise |
 | `promiseAny` | `reject(new AggregateError([], ...))` immediately | Resolves on first fulfillment; rejects with `AggregateError(errors, ...)` only when all reject |
+
+## Practice Notes (`2026-12-23` — Mock Round: 3/5)
+
+- **`[...iterable]` vs `Array.from`**: `Array.from(123)` silently returns `[]` instead of throwing `TypeError`; using `[...iterable]` inside `new Promise(...)` properly rejects non-iterables (`123`, `null`) while supporting `Set` and strings.
+- **`results[i]` + Counter**: Never use `results.push(val)` (breaks input order) or `results.length === items.length` (sparse index assignment jumps `.length` early); always track a separate `--remaining === 0` counter.
+- **`promiseAllSettled` via `Promise.all`**: Map each item with `Promise.resolve(item).then(value => ({ status: "fulfilled", value }), reason => ({ status: "rejected", reason }))` and pass the array to `Promise.all`.
+- **`promiseAny` Error Order**: `err.errors` preserves **input order** (`errors[i] = err`), even when later promises reject earlier.
