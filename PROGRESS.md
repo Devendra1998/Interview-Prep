@@ -49,9 +49,18 @@ last_updated: 2026-12-24
 | 05 | Deep Utilities (`deepClone`, `deepEqual`, `flattenObject`) | `studied` | 3/5 | Modified by Laptop | [05-deep-clone-equal-flatten.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/05-deep-clone-equal-flatten.md) |
 | 06 | Classic JS Systems (`EventEmitter` & `LRU Cache`) | `studied` | 3/5 | Modified by Laptop | [06-event-emitter-and-lru-cache.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/06-event-emitter-and-lru-cache.md) |
 
+### 04 - Browser APIs & DOM
+
+| # | Topic | Status | Confidence (1-5) | Last Modified By | File |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Events: Bubbling, Capturing & Delegation | `todo` | 0/5 | Modified by Laptop | [01-events-bubbling-capturing-delegation.md](./Frontend%20Interview%20Prep/JavaScript/04%20-%20Browser%20APIs%20&%20DOM/01-events-bubbling-capturing-delegation.md) |
+| 02 | DOM, Reflow/Repaint & Observers | `todo` | 0/5 | Modified by Laptop | [02-dom-reflow-repaint-and-observers.md](./Frontend%20Interview%20Prep/JavaScript/04%20-%20Browser%20APIs%20&%20DOM/02-dom-reflow-repaint-and-observers.md) |
+| 03 | Web Storage, Cookies & IndexedDB | `todo` | 0/5 | Modified by Laptop | [03-web-storage-cookies-and-indexeddb.md](./Frontend%20Interview%20Prep/JavaScript/04%20-%20Browser%20APIs%20&%20DOM/03-web-storage-cookies-and-indexeddb.md) |
+| 04 | Fetch, CORS & HTTP Caching | `todo` | 0/5 | Modified by Laptop | [04-fetch-cors-and-http-caching.md](./Frontend%20Interview%20Prep/JavaScript/04%20-%20Browser%20APIs%20&%20DOM/04-fetch-cors-and-http-caching.md) |
+| 05 | Web Workers, Messaging & Timers | `todo` | 0/5 | Modified by Laptop | [05-web-workers-messaging-and-timers.md](./Frontend%20Interview%20Prep/JavaScript/04%20-%20Browser%20APIs%20&%20DOM/05-web-workers-messaging-and-timers.md) |
+
 ## Remaining Upcoming JavaScript Modules
 
-- [ ] `04 - Browser APIs & DOM`
 - [ ] `05 - Machine Coding`
 - [ ] `06 - Architecture & Internals`
 - [ ] `07 - OOP & Functional Programming`
