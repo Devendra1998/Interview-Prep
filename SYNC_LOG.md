@@ -3,7 +3,7 @@ title: Interview Prep Two-Way Sync Log
 github_repo: https://github.com/Devendra1998/Interview-Prep.git
 github_branch: main
 gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
-last_sync_at: 2026-12-24T16:33:00+05:30
+last_sync_at: 2026-12-24T17:06:00+05:30
 last_modified_by: Modified by Laptop
 sync_status: in-sync
 ---
@@ -75,3 +75,4 @@ This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (P
 | 2026-12-23 19:33 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/03 - Coding & Polyfills/03-promise-combinator-polyfills.js`, `03-promise-combinator-polyfills.md`, `PROGRESS.md`, `SYNC_LOG.md` | `947729c` / Drive synced | Completed Promise Combinator Polyfills mock round (`status: studied`, `confidence: 3/5`), fixed `[...iterable]`, and added `promiseAllSettledViaAll` & edge tests | GitHub & Google Drive |
 | 2026-12-24 08:45 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/03 - Coding & Polyfills/04-debounce-and-throttle.js`, `04-debounce-and-throttle.md`, `PROGRESS.md`, `SYNC_LOG.md` | `43948f4` / Drive synced | Completed Rate Limiting (`debounce` & `throttle`) mock round (`status: studied`, `confidence: 4/5`) and added leading, `.cancel()`, and `this` tests | GitHub & Google Drive |
 | 2026-12-24 16:33 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/03 - Coding & Polyfills/05-deep-clone-equal-flatten.js`, `05-deep-clone-equal-flatten.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive sync | Completed Deep Utilities mock round (`status: studied`, `confidence: 3/5`), added `Map`/`Set` clone, fixed `Date` vs `{}`, and added edge tests | GitHub & Google Drive |
+| 2026-12-24 17:06 IST | GitHub & Google Drive | `Modified by Laptop` | `Frontend Interview Prep/JavaScript/03 - Coding & Polyfills/06-event-emitter-and-lru-cache.js`, `06-event-emitter-and-lru-cache.md`, `PROGRESS.md`, `SYNC_LOG.md` | Pending push / Drive sync | Completed Classic JS Systems mock round (`status: studied`, `confidence: 3/5`; `03 - Coding & Polyfills` 6/6!) and added `once`+`off`, `put` MRU, and `LRUCache(0)` edge tests | GitHub & Google Drive |

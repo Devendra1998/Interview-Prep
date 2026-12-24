@@ -77,3 +77,29 @@ console.log("LRU get('a'):", lru.get("a")); // 1 (a becomes MRU)
 lru.put("c", 3); // evicts 'b'
 console.log("LRU get('b'):", lru.get("b")); // -1
 console.log("LRU keys order:", [...lru.cache.keys()]); // ["a", "c"]
+
+// Edge-case 1: EventEmitter once() cancelled via off() before emit & snapshot iteration
+const cancelled = [];
+const handler = (v) => cancelled.push(v);
+bus.once("save", handler);
+bus.off("save", handler);
+bus.emit("save", 1);
+console.log("once + off before emit:", cancelled); // []
+
+// Edge-case 2: LRUCache put() on existing key moves it to MRU (delete before set)
+const lruUpdate = new LRUCache(2);
+lruUpdate.put("x", 1);
+lruUpdate.put("y", 2);
+lruUpdate.put("x", 10); // refreshes "x" to MRU -> order ["y", "x"]
+lruUpdate.put("z", 3); // evicts "y"
+console.log(
+  "LRU update MRU:",
+  lruUpdate.get("x"),
+  lruUpdate.get("y"),
+  lruUpdate.get("z")
+); // 10 -1 3
+
+// Edge-case 3: LRUCache(0) immediately evicts any inserted key
+const zeroLru = new LRUCache(0);
+zeroLru.put("a", 1);
+console.log("LRU(0) get('a') & size:", zeroLru.get("a"), zeroLru.cache.size); // -1 0
