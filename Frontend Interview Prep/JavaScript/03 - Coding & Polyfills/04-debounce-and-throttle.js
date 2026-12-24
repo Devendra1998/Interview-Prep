@@ -67,3 +67,29 @@ setTimeout(() => {
   console.log("debouncedCalls (only final):", debouncedCalls); // ["react"]
   console.log("throttledCalls (leading + trailing):", throttledCalls); // [10, 30]
 }, 80);
+
+// Edge-case tests: leading debounce, .cancel(), & `this` preservation
+const leadingCalls = [];
+const payNow = debounce((id) => leadingCalls.push(id), 25, { leading: true });
+payNow("pay-1"); // fires immediately
+payNow("pay-2"); // ignored during active timer
+
+const cancelledCalls = [];
+const cancelableSearch = debounce((q) => cancelledCalls.push(q), 25);
+cancelableSearch("will-cancel");
+cancelableSearch.cancel();
+
+const inputBox = {
+  apiUrl: "/search",
+  logQuery: [],
+  handleInput: debounce(function (q) {
+    this.logQuery.push(`${this.apiUrl} ${q}`);
+  }, 20),
+};
+inputBox.handleInput("react");
+
+setTimeout(() => {
+  console.log("leadingCalls (first only):", leadingCalls);   // ["pay-1"]
+  console.log("cancelledCalls (empty):", cancelledCalls);     // []
+  console.log("this preserved on method:", inputBox.logQuery); // ["/search react"]
+}, 90);

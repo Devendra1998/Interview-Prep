@@ -1,7 +1,7 @@
 ---
 title: Interview Prep Progress Tracker
 last_modified_by: Modified by Laptop
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 # Interview Prep Progress Tracker
@@ -45,7 +45,7 @@ last_updated: 2026-12-23
 | 01 | Function Polyfills (`call`, `apply`, `bind`, `memoize`) | `studied` | 4/5 | Modified by Laptop | [01-function-polyfills.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/01-function-polyfills.md) |
 | 02 | Array Polyfills (`map`, `filter`, `reduce`, `flat`) | `studied` | 4/5 | Modified by Laptop | [02-array-polyfills.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/02-array-polyfills.md) |
 | 03 | Promise Combinator Polyfills | `studied` | 3/5 | Modified by Laptop | [03-promise-combinator-polyfills.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/03-promise-combinator-polyfills.md) |
-| 04 | Rate Limiting (`debounce` & `throttle`) | `todo` | 0/5 | Modified by Laptop | [04-debounce-and-throttle.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/04-debounce-and-throttle.md) |
+| 04 | Rate Limiting (`debounce` & `throttle`) | `studied` | 4/5 | Modified by Laptop | [04-debounce-and-throttle.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/04-debounce-and-throttle.md) |
 | 05 | Deep Utilities (`deepClone`, `deepEqual`, `flattenObject`) | `todo` | 0/5 | Modified by Laptop | [05-deep-clone-equal-flatten.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/05-deep-clone-equal-flatten.md) |
 | 06 | Classic JS Systems (`EventEmitter` & `LRU Cache`) | `todo` | 0/5 | Modified by Laptop | [06-event-emitter-and-lru-cache.md](./Frontend%20Interview%20Prep/JavaScript/03%20-%20Coding%20&%20Polyfills/06-event-emitter-and-lru-cache.md) |
 
