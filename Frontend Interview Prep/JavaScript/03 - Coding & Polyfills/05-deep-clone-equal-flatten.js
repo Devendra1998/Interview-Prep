@@ -9,6 +9,22 @@ function deepClone(val, seen = new WeakMap()) {
   if (seen.has(val)) return seen.get(val);
   if (val instanceof Date) return new Date(val.getTime());
   if (val instanceof RegExp) return new RegExp(val.source, val.flags);
+  if (val instanceof Map) {
+    const clone = new Map();
+    seen.set(val, clone);
+    for (const [k, v] of val) {
+      clone.set(deepClone(k, seen), deepClone(v, seen));
+    }
+    return clone;
+  }
+  if (val instanceof Set) {
+    const clone = new Set();
+    seen.set(val, clone);
+    for (const item of val) {
+      clone.add(deepClone(item, seen));
+    }
+    return clone;
+  }
 
   const clone = Array.isArray(val) ? [] : {};
   seen.set(val, clone);
@@ -21,7 +37,9 @@ function deepClone(val, seen = new WeakMap()) {
 function deepEqual(a, b, seen = new WeakMap()) {
   if (Object.is(a, b)) return true;
   if (a === null || b === null || typeof a !== "object" || typeof b !== "object") return false;
-  if (a instanceof Date && b instanceof Date) return a.getTime() === b.getTime();
+  if (a instanceof Date || b instanceof Date) {
+    return a instanceof Date && b instanceof Date && a.getTime() === b.getTime();
+  }
   if (Array.isArray(a) !== Array.isArray(b)) return false;
 
   if (seen.get(a) === b) return true;
@@ -54,3 +72,12 @@ console.log("deepClone circular preserved:", cloned !== node && cloned.self === 
 console.log("deepEqual(node, cloned):", deepEqual(node, cloned));
 console.log("deepEqual NaN:", deepEqual({ x: NaN }, { x: NaN }));
 console.log("flattenObject:", flattenObject({ a: { b: [10, 20], c: null } }));
+
+// Edge-case tests: Date vs {}, undefined keys, Map/Set deepClone, Date leaf in flatten
+console.log("deepEqual(Date, {}):", deepEqual(new Date(0), {})); // false
+console.log("deepEqual({a:undefined}, {b:undefined}):", deepEqual({ a: undefined }, { b: undefined })); // false
+const clonedSet = deepClone(new Set([{ a: 1 }]));
+console.log("deepClone Set item cloned:", [...clonedSet][0].a === 1);
+const clonedMap = deepClone(new Map([[{ k: 1 }, { v: 2 }]]));
+console.log("deepClone Map size:", clonedMap.size);
+console.log("flattenObject Date & empty:", flattenObject({ user: { joined: new Date(0), empty: {} } }));

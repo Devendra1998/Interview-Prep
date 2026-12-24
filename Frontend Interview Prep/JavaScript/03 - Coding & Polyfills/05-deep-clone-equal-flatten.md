@@ -4,10 +4,10 @@ category: 03 - Coding & Polyfills
 type: coding
 priority: high
 related_code: ./05-deep-clone-equal-flatten.js
-status: todo
-confidence: 0
+status: studied
+confidence: 3
 last_modified_by: Modified by Laptop
-last_practiced: null
+last_practiced: 2026-12-24
 ---
 
 # Deep Utilities (`deepClone`, `deepEqual`, `flattenObject`)
@@ -26,3 +26,10 @@ last_practiced: null
 - Convert nested objects/arrays into flat dot-notation keys:
   `{ a: { b: [10, 20] } }` → `{ "a.b.0": 10, "a.b.1": 20 }`.
 - Beware empty objects/arrays and `null` values (treat `null` as a leaf value!).
+
+## Practice Notes (`2026-12-24` — Mock Round: 3/5)
+
+- **`deepClone` Order & `Reflect.ownKeys`**: Always call `seen.set(val, clone)` **before** recursing into children so circular references (`node.self = node`) don't overflow the stack; `Reflect.ownKeys` preserves `Symbol` and non-enumerable keys, and `Map`/`Set` need their own `instanceof` branches.
+- **`deepEqual` `Date` vs `{}` Bug**: Check `if (a instanceof Date || b instanceof Date)` (not `&&`) so comparing a `Date` against `{}` returns `false` instead of passing empty `Object.keys` length check.
+- **`deepEqual` Key Ownership**: Always guard with `Object.hasOwn(b, k)` so `{ a: undefined }` vs `{ b: undefined }` returns `false`.
+- **`flattenObject` Leaf Check**: `val !== null` avoids `Object.keys(null)` `TypeError`, and `Object.keys(val).length > 0` keeps `Date` and `{}` intact as leaf values.
