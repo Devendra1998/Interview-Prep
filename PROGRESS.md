@@ -97,4 +97,35 @@ last_updated: 2026-12-29
 
 ## Remaining Upcoming JavaScript Modules
 
-All 8 JavaScript interview modules (`01`–`08`) are scaffolded with guides and runnable simulations! Next up: practice `04`–`08` and expand `Backend Interview Prep`.
+All 8 JavaScript interview modules (`01`–`08`) are scaffolded with guides and runnable simulations!
+
+## Frontend Interview Prep — React
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Fundamentals & Rendering` | JSX, Components, Props, Batching & Reconciliation | `todo` | [README.md](./Frontend%20Interview%20Prep/React/01%20-%20Fundamentals%20&%20Rendering/README.md) |
+| `02 - Hooks & Effects` | `useState`, `useRef`, `useEffect`, Cleanup & `useReducer` | `todo` | [README.md](./Frontend%20Interview%20Prep/React/02%20-%20Hooks%20&%20Effects/README.md) |
+| `03 - State Management & Context` | Context Re-renders & `useSyncExternalStore` | `todo` | [README.md](./Frontend%20Interview%20Prep/React/03%20-%20State%20Management%20&%20Context/README.md) |
+| `04 - Performance & Concurrent React` | `memo`/`useMemo`/`useCallback`, `Suspense` & `useTransition` | `todo` | [README.md](./Frontend%20Interview%20Prep/React/04%20-%20Performance%20&%20Concurrent%20React/README.md) |
+| `05 - Patterns, Forms & Error Boundaries` | Compound Components, Portals, Forms & Error Boundaries | `todo` | [README.md](./Frontend%20Interview%20Prep/React/05%20-%20Patterns,%20Forms%20&%20Error%20Boundaries/README.md) |
+| `06 - Machine Coding in React` | Debounced Search, Pagination, Modal & Tabs | `todo` | [README.md](./Frontend%20Interview%20Prep/React/06%20-%20Machine%20Coding%20in%20React/README.md) |
+
+## Frontend Interview Prep — Next.js
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - App Router & File Conventions` | Layouts, Templates, Dynamic, Parallel & Intercepting Routes | `todo` | [README.md](./Frontend%20Interview%20Prep/Next.js/01%20-%20App%20Router%20&%20File%20Conventions/README.md) |
+| `02 - Server vs Client Components` | RSC Boundaries, Serialization & Context Bridge | `todo` | [README.md](./Frontend%20Interview%20Prep/Next.js/02%20-%20Server%20vs%20Client%20Components/README.md) |
+| `03 - Data Fetching, Caching & Revalidation` | `fetch` Caching, `revalidateTag` & Server Actions | `todo` | [README.md](./Frontend%20Interview%20Prep/Next.js/03%20-%20Data%20Fetching,%20Caching%20&%20Revalidation/README.md) |
+| `04 - Rendering, Streaming & Edge` | Streaming SSR, PPR, Middleware & Route Handlers | `todo` | [README.md](./Frontend%20Interview%20Prep/Next.js/04%20-%20Rendering,%20Streaming%20&%20Edge/README.md) |
+| `05 - Performance, SEO & Production` | `next/image`, `next/font`, Metadata & Hydration | `todo` | [README.md](./Frontend%20Interview%20Prep/Next.js/05%20-%20Performance,%20SEO%20&%20Production/README.md) |
+
+## Frontend Interview Prep — TypeScript
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Type System Fundamentals` | Primitives, Narrowing, `satisfies`, `unknown` & `never` | `todo` | [README.md](./Frontend%20Interview%20Prep/TypeScript/01%20-%20Type%20System%20Fundamentals/README.md) |
+| `02 - Generics & Constraints` | Generic Functions, `keyof` & Generic Stores | `todo` | [README.md](./Frontend%20Interview%20Prep/TypeScript/02%20-%20Generics%20&%20Constraints/README.md) |
+| `03 - Utility & Mapped Types` | `Pick`, `Omit`, Mapped Modifiers & Template Literals | `todo` | [README.md](./Frontend%20Interview%20Prep/TypeScript/03%20-%20Utility%20&%20Mapped%20Types/README.md) |
+| `04 - Conditional Types & Type Inference` | Conditional Distribution, `infer` & Discriminated Unions | `todo` | [README.md](./Frontend%20Interview%20Prep/TypeScript/04%20-%20Conditional%20Types%20&%20Type%20Inference/README.md) |
+| `05 - React TypeScript & Practical Patterns` | Typed Hooks/Events/Refs & Polymorphic `as` Components | `todo` | [README.md](./Frontend%20Interview%20Prep/TypeScript/05%20-%20React%20TypeScript%20&%20Practical%20Patterns/README.md) |
