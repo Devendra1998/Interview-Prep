@@ -212,3 +212,11 @@ All 8 JavaScript interview modules (`01`–`08`) are scaffolded with guides and 
 | `02 - Networking, DNS, TLS & Nginx` | DNS, TLS 1.3, Security Headers & Nginx Reverse Proxy | `todo` | [README.md](./Deployment%20&%20DevOps/02%20-%20Networking,%20DNS,%20TLS%20&%20Nginx/README.md) |
 | `03 - CI-CD & Release Strategies` | GitHub Actions OIDC Pipeline & Canary Auto-Rollback | `todo` | [README.md](./Deployment%20&%20DevOps/03%20-%20CI-CD%20&%20Release%20Strategies/README.md) |
 | `04 - Cloud, CDN & Kubernetes Basics` | CDN `s-maxage` Purge, Serverless vs Containers & K8s HPA | `todo` | [README.md](./Deployment%20&%20DevOps/04%20-%20Cloud,%20CDN%20&%20Kubernetes%20Basics/README.md) |
+
+## Architecture and Tech Decisions
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Frontend Stack & Library Selection` | Vite SPA vs Next.js vs Astro, State & UI Libraries | `todo` | [README.md](./Architecture%20and%20Tech%20Decisions/01%20-%20Frontend%20Stack%20&%20Library%20Selection/README.md) |
+| `02 - Backend, API & Database Selection` | Monolith vs Microservices, API Protocols & DB Decision Tree | `todo` | [README.md](./Architecture%20and%20Tech%20Decisions/02%20-%20Backend,%20API%20&%20Database%20Selection/README.md) |
+| `03 - ADR Templates & Full-Stack Blueprints` | ADR Template, Worked Example & SaaS/E-Commerce/Chat Blueprints | `todo` | [README.md](./Architecture%20and%20Tech%20Decisions/03%20-%20ADR%20Templates%20&%20Full-Stack%20Blueprints/README.md) |

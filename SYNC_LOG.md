@@ -3,7 +3,7 @@ title: Interview Prep Two-Way Sync Log
 github_repo: https://github.com/Devendra1998/Interview-Prep.git
 github_branch: main
 gdrive_root_folder_id: 1m6cSGOh8Aa0cLUdRpL1DZ4s5Y0uRMqiz
-last_sync_at: 2026-12-29T15:30:00+05:30
+last_sync_at: 2026-12-29T15:34:00+05:30
 last_modified_by: Modified by Laptop
 sync_status: in-sync
 ---
@@ -81,4 +81,5 @@ This file tracks all changes made from **GitHub (Laptop)** and **Google Drive (P
 | 2026-12-29 15:10 IST | GitHub / Laptop | `Modified by Laptop` | `Frontend Interview Prep/React/*` (32 files), `Next.js/*` (25 files), `TypeScript/*` (25 files), `PROGRESS.md`, `SYNC_LOG.md` | `d0f8839` | Created React (6 modules), Next.js (5 modules), and TypeScript (5 modules) folders with `.md` guides and `.jsx`/`.tsx`/`.ts` files (10 `.ts` verified in Node) | GitHub (`d0f8839`) |
 | 2026-12-29 15:18 IST | GitHub / Laptop | `Modified by Laptop` | `Frontend Interview Prep/HTML & CSS/*` (15), `Testing & Debugging/*` (10), `Frontend System Design/*` (10), `Build Tooling & DevOps/*` (10), `Frontend DSA/*` (10), `PROGRESS.md`, `SYNC_LOG.md` | `2a78b0a` | Created 5 remaining Frontend tracks (55 files total; all 16 `.js`/`.test.js`/`.ts` files verified in Node v24) and updated `PROGRESS.md` | GitHub (`2a78b0a`) |
 | 2026-12-29 15:25 IST | GitHub / Laptop | `Modified by Laptop` | `Backend Interview Prep/*` (60 files across 6 tracks), `PROGRESS.md`, `SYNC_LOG.md` | `44d5b50` | Created complete Backend prep curriculum (6 tracks, 12 modules, 60 files; all 22 `.js`/`.ts`/`.test.js` verified in Node v24) and updated `PROGRESS.md` | GitHub (`44d5b50`) |
-| 2026-12-29 15:30 IST | GitHub / Laptop | `Modified by Laptop` | `Deployment & DevOps/*` (20 files across 4 modules), `PROGRESS.md`, `SYNC_LOG.md` | Pending push | Created `Deployment & DevOps` (`Dockerfile`, `docker-compose.yml`, `nginx.conf`, `deploy.yml`, `k8s-deployment.yaml`, 8 `.md` guides, 3 verified `.js` simulations) | Pending |
+| 2026-12-29 15:30 IST | GitHub / Laptop | `Modified by Laptop` | `Deployment & DevOps/*` (20 files across 4 modules), `PROGRESS.md`, `SYNC_LOG.md` | `e91731d` | Created `Deployment & DevOps` (`Dockerfile`, `docker-compose.yml`, `nginx.conf`, `deploy.yml`, `k8s-deployment.yaml`, 8 `.md` guides, 3 verified `.js` simulations) | GitHub (`e91731d`) |
+| 2026-12-29 15:34 IST | GitHub / Laptop | `Modified by Laptop` | `Architecture and Tech Decisions/*` (15 files across 3 modules), `PROGRESS.md`, `SYNC_LOG.md` | Pending push | Created `Architecture and Tech Decisions` (decision matrices, ADR template/example, blueprints, 5 verified `.ts` recommenders) | Pending |
