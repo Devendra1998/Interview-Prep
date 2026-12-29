@@ -165,3 +165,41 @@ All 8 JavaScript interview modules (`01`–`08`) are scaffolded with guides and 
 | --- | --- | --- | --- |
 | `01 - DOM Trees & UI Algorithms` | Mirror DOM Node, `getElementsByTagName` & Trie Autocomplete | `todo` | [README.md](./Frontend%20Interview%20Prep/Frontend%20DSA/01%20-%20DOM%20Trees%20&%20UI%20Algorithms/README.md) |
 | `02 - Async Graphs & Task Scheduling` | Concurrency `TaskRunner`, Sliding-Window Limiter & Topo Sort | `todo` | [README.md](./Frontend%20Interview%20Prep/Frontend%20DSA/02%20-%20Async%20Graphs%20&%20Task%20Scheduling/README.md) |
+
+## Backend Interview Prep
+
+### Node.js & Runtime Internals
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Event Loop, Streams & Buffers` | Libuv Phases, `nextTick`, Streams & `pipeline()` | `todo` | [README.md](./Backend%20Interview%20Prep/Node.js%20&%20Runtime%20Internals/01%20-%20Event%20Loop,%20Streams%20&%20Buffers/README.md) |
+| `02 - Process, Clustering & Worker Threads` | `cluster` vs `worker_threads` & Graceful Shutdown | `todo` | [README.md](./Backend%20Interview%20Prep/Node.js%20&%20Runtime%20Internals/02%20-%20Process,%20Clustering%20&%20Worker%20Threads/README.md) |
+
+### APIs, REST & Real-Time
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - REST, Validation & Rate Limiting` | Idempotency-Key, Cursor Pagination & Token Bucket | `todo` | [README.md](./Backend%20Interview%20Prep/APIs,%20REST%20&%20Real-Time/01%20-%20REST,%20Validation%20&%20Rate%20Limiting/README.md) |
+| `02 - GraphQL, gRPC & WebSockets` | `DataLoader` `N+1` Batching, WebSockets, SSE & Webhooks | `todo` | [README.md](./Backend%20Interview%20Prep/APIs,%20REST%20&%20Real-Time/02%20-%20GraphQL,%20gRPC%20&%20WebSockets/README.md) |
+
+### Databases & Data Modeling
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - SQL, Indexing & Transactions` | B-Tree Composite Indexes, `EXPLAIN`, ACID & `FOR UPDATE` | `todo` | [README.md](./Backend%20Interview%20Prep/Databases%20&%20Data%20Modeling/01%20-%20SQL,%20Indexing%20&%20Transactions/README.md) |
+| `02 - NoSQL, Sharding & Schema Design` | Consistent Hashing, CAP, Replication & Quorum `W+R>N` | `todo` | [README.md](./Backend%20Interview%20Prep/Databases%20&%20Data%20Modeling/02%20-%20NoSQL,%20Sharding%20&%20Schema%20Design/README.md) |
+
+### Authentication & Backend Security
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Sessions, JWT & OAuth2` | JWT Alg Pinning, Refresh Rotation, PKCE & Anti-IDOR | `todo` | [README.md](./Backend%20Interview%20Prep/Authentication%20&%20Backend%20Security/01%20-%20Sessions,%20JWT%20&%20OAuth2/README.md) |
+| `02 - Hashing, Injection & API Hardening` | `scrypt` + `timingSafeEqual`, SQLi & SSRF Protection | `todo` | [README.md](./Backend%20Interview%20Prep/Authentication%20&%20Backend%20Security/02%20-%20Hashing,%20Injection%20&%20API%20Hardening/README.md) |
+
+### Caching, Queues & Messaging
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Redis Caching Strategies` | Cache-Aside, Singleflight Stampede Guard & Fencing Locks | `todo` | [README.md](./Backend%20Interview%20Prep/Caching,%20Queues%20&%20Messaging/01%20-%20Redis%20Caching%20Strategies/README.md) |
+| `02 - Message Queues & Event-Driven Systems` | Kafka vs RabbitMQ, DLQ Retries, Outbox & Saga Pattern | `todo` | [README.md](./Backend%20Interview%20Prep/Caching,%20Queues%20&%20Messaging/02%20-%20Message%20Queues%20&%20Event-Driven%20Systems/README.md) |
+
+### Backend System Design & Observability
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Scalability, Load Balancing & Resilience` | L4/L7 LB, Circuit Breaker & URL Shortener Design | `todo` | [README.md](./Backend%20Interview%20Prep/Backend%20System%20Design%20&%20Observability/01%20-%20Scalability,%20Load%20Balancing%20&%20Resilience/README.md) |
+| `02 - Docker, Microservices & Observability` | `AsyncLocalStorage` Logs, Metrics & `/healthz` vs `/readyz` | `todo` | [README.md](./Backend%20Interview%20Prep/Backend%20System%20Design%20&%20Observability/02%20-%20Docker,%20Microservices%20&%20Observability/README.md) |
