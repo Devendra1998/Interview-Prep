@@ -1,7 +1,7 @@
 ---
 title: Interview Prep Progress Tracker
 last_modified_by: Modified by Laptop
-last_updated: 2026-12-24
+last_updated: 2026-12-29
 ---
 
 # Interview Prep Progress Tracker
@@ -59,9 +59,42 @@ last_updated: 2026-12-24
 | 04 | Fetch, CORS & HTTP Caching | `todo` | 0/5 | Modified by Laptop | [04-fetch-cors-and-http-caching.md](./Frontend%20Interview%20Prep/JavaScript/04%20-%20Browser%20APIs%20&%20DOM/04-fetch-cors-and-http-caching.md) |
 | 05 | Web Workers, Messaging & Timers | `todo` | 0/5 | Modified by Laptop | [05-web-workers-messaging-and-timers.md](./Frontend%20Interview%20Prep/JavaScript/04%20-%20Browser%20APIs%20&%20DOM/05-web-workers-messaging-and-timers.md) |
 
+### 05 - Machine Coding
+
+| # | Topic | Status | Confidence (1-5) | Last Modified By | File |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Autocomplete / Typeahead & Caching | `todo` | 0/5 | Modified by Laptop | [01-autocomplete-typeahead-and-caching.md](./Frontend%20Interview%20Prep/JavaScript/05%20-%20Machine%20Coding/01-autocomplete-typeahead-and-caching.md) |
+| 02 | Infinite Scroll & Virtual List | `todo` | 0/5 | Modified by Laptop | [02-infinite-scroll-and-virtual-list.md](./Frontend%20Interview%20Prep/JavaScript/05%20-%20Machine%20Coding/02-infinite-scroll-and-virtual-list.md) |
+| 03 | Toast Queue, Modal & Tabs Widgets | `todo` | 0/5 | Modified by Laptop | [03-toast-modal-and-tabs-widgets.md](./Frontend%20Interview%20Prep/JavaScript/05%20-%20Machine%20Coding/03-toast-modal-and-tabs-widgets.md) |
+| 04 | Nested Comments & Undo/Redo State | `todo` | 0/5 | Modified by Laptop | [04-nested-comments-and-undo-redo-state.md](./Frontend%20Interview%20Prep/JavaScript/05%20-%20Machine%20Coding/04-nested-comments-and-undo-redo-state.md) |
+
+### 06 - Architecture & Internals
+
+| # | Topic | Status | Confidence (1-5) | Last Modified By | File |
+| --- | --- | --- | --- | --- | --- |
+| 01 | V8 Engine, JIT & Hidden Classes | `todo` | 0/5 | Modified by Laptop | [01-v8-engine-jit-and-hidden-classes.md](./Frontend%20Interview%20Prep/JavaScript/06%20-%20Architecture%20&%20Internals/01-v8-engine-jit-and-hidden-classes.md) |
+| 02 | State Management, Redux & Signals | `todo` | 0/5 | Modified by Laptop | [02-state-management-redux-and-signals.md](./Frontend%20Interview%20Prep/JavaScript/06%20-%20Architecture%20&%20Internals/02-state-management-redux-and-signals.md) |
+| 03 | Virtual DOM, Reconciliation & Fiber | `todo` | 0/5 | Modified by Laptop | [03-virtual-dom-reconciliation-and-fiber.md](./Frontend%20Interview%20Prep/JavaScript/06%20-%20Architecture%20&%20Internals/03-virtual-dom-reconciliation-and-fiber.md) |
+| 04 | SPA Routing, SSR/CSR & Microfrontends | `todo` | 0/5 | Modified by Laptop | [04-routing-spa-ssr-and-microfrontends.md](./Frontend%20Interview%20Prep/JavaScript/06%20-%20Architecture%20&%20Internals/04-routing-spa-ssr-and-microfrontends.md) |
+
+### 07 - OOP & Functional Programming
+
+| # | Topic | Status | Confidence (1-5) | Last Modified By | File |
+| --- | --- | --- | --- | --- | --- |
+| 01 | SOLID Principles & OOP Patterns | `todo` | 0/5 | Modified by Laptop | [01-solid-principles-and-oop-patterns.md](./Frontend%20Interview%20Prep/JavaScript/07%20-%20OOP%20&%20Functional%20Programming/01-solid-principles-and-oop-patterns.md) |
+| 02 | Immutability, Pure Functions & Composition | `todo` | 0/5 | Modified by Laptop | [02-immutability-pure-functions-and-composition.md](./Frontend%20Interview%20Prep/JavaScript/07%20-%20OOP%20&%20Functional%20Programming/02-immutability-pure-functions-and-composition.md) |
+| 03 | Currying, Partial Application & Lazy Evaluation | `todo` | 0/5 | Modified by Laptop | [03-currying-partial-and-lazy-evaluation.md](./Frontend%20Interview%20Prep/JavaScript/07%20-%20OOP%20&%20Functional%20Programming/03-currying-partial-and-lazy-evaluation.md) |
+| 04 | Functional Error Handling (`Result` & `Option`) | `todo` | 0/5 | Modified by Laptop | [04-either-maybe-and-fp-error-handling.md](./Frontend%20Interview%20Prep/JavaScript/07%20-%20OOP%20&%20Functional%20Programming/04-either-maybe-and-fp-error-handling.md) |
+
+### 08 - Security & Performance
+
+| # | Topic | Status | Confidence (1-5) | Last Modified By | File |
+| --- | --- | --- | --- | --- | --- |
+| 01 | XSS, CSRF, CSP & Prototype Pollution | `todo` | 0/5 | Modified by Laptop | [01-xss-csrf-csp-and-browser-security.md](./Frontend%20Interview%20Prep/JavaScript/08%20-%20Security%20&%20Performance/01-xss-csrf-csp-and-browser-security.md) |
+| 02 | Core Web Vitals (`LCP`, `INP`, `CLS`) | `todo` | 0/5 | Modified by Laptop | [02-core-web-vitals-lcp-inp-cls.md](./Frontend%20Interview%20Prep/JavaScript/08%20-%20Security%20&%20Performance/02-core-web-vitals-lcp-inp-cls.md) |
+| 03 | Asset Loading, Script Defer & Caching | `todo` | 0/5 | Modified by Laptop | [03-asset-loading-bundling-and-caching.md](./Frontend%20Interview%20Prep/JavaScript/08%20-%20Security%20&%20Performance/03-asset-loading-bundling-and-caching.md) |
+| 04 | Runtime Memory Leaks & Profiling | `todo` | 0/5 | Modified by Laptop | [04-runtime-memory-leaks-and-profiling.md](./Frontend%20Interview%20Prep/JavaScript/08%20-%20Security%20&%20Performance/04-runtime-memory-leaks-and-profiling.md) |
+
 ## Remaining Upcoming JavaScript Modules
 
-- [ ] `05 - Machine Coding`
-- [ ] `06 - Architecture & Internals`
-- [ ] `07 - OOP & Functional Programming`
-- [ ] `08 - Security & Performance`
+All 8 JavaScript interview modules (`01`–`08`) are scaffolded with guides and runnable simulations! Next up: practice `04`–`08` and expand `Backend Interview Prep`.
