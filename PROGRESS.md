@@ -203,3 +203,12 @@ All 8 JavaScript interview modules (`01`–`08`) are scaffolded with guides and 
 | --- | --- | --- | --- |
 | `01 - Scalability, Load Balancing & Resilience` | L4/L7 LB, Circuit Breaker & URL Shortener Design | `todo` | [README.md](./Backend%20Interview%20Prep/Backend%20System%20Design%20&%20Observability/01%20-%20Scalability,%20Load%20Balancing%20&%20Resilience/README.md) |
 | `02 - Docker, Microservices & Observability` | `AsyncLocalStorage` Logs, Metrics & `/healthz` vs `/readyz` | `todo` | [README.md](./Backend%20Interview%20Prep/Backend%20System%20Design%20&%20Observability/02%20-%20Docker,%20Microservices%20&%20Observability/README.md) |
+
+## Deployment & DevOps
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Docker & Containers` | Multi-stage `Dockerfile`, Docker Compose & Healthchecks | `todo` | [README.md](./Deployment%20&%20DevOps/01%20-%20Docker%20&%20Containers/README.md) |
+| `02 - Networking, DNS, TLS & Nginx` | DNS, TLS 1.3, Security Headers & Nginx Reverse Proxy | `todo` | [README.md](./Deployment%20&%20DevOps/02%20-%20Networking,%20DNS,%20TLS%20&%20Nginx/README.md) |
+| `03 - CI-CD & Release Strategies` | GitHub Actions OIDC Pipeline & Canary Auto-Rollback | `todo` | [README.md](./Deployment%20&%20DevOps/03%20-%20CI-CD%20&%20Release%20Strategies/README.md) |
+| `04 - Cloud, CDN & Kubernetes Basics` | CDN `s-maxage` Purge, Serverless vs Containers & K8s HPA | `todo` | [README.md](./Deployment%20&%20DevOps/04%20-%20Cloud,%20CDN%20&%20Kubernetes%20Basics/README.md) |
