@@ -129,3 +129,39 @@ All 8 JavaScript interview modules (`01`–`08`) are scaffolded with guides and 
 | `03 - Utility & Mapped Types` | `Pick`, `Omit`, Mapped Modifiers & Template Literals | `todo` | [README.md](./Frontend%20Interview%20Prep/TypeScript/03%20-%20Utility%20&%20Mapped%20Types/README.md) |
 | `04 - Conditional Types & Type Inference` | Conditional Distribution, `infer` & Discriminated Unions | `todo` | [README.md](./Frontend%20Interview%20Prep/TypeScript/04%20-%20Conditional%20Types%20&%20Type%20Inference/README.md) |
 | `05 - React TypeScript & Practical Patterns` | Typed Hooks/Events/Refs & Polymorphic `as` Components | `todo` | [README.md](./Frontend%20Interview%20Prep/TypeScript/05%20-%20React%20TypeScript%20&%20Practical%20Patterns/README.md) |
+
+## Frontend Interview Prep — HTML & CSS
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Semantic HTML & Accessibility` | Landmarks, Forms, WAI-ARIA, Live Regions & Keyboard A11y | `todo` | [README.md](./Frontend%20Interview%20Prep/HTML%20&%20CSS/01%20-%20Semantic%20HTML%20&%20Accessibility/README.md) |
+| `02 - Layouts, Positioning & Stacking` | Flexbox, CSS Grid, `z-index` Stacking Contexts & `sticky` Traps | `todo` | [README.md](./Frontend%20Interview%20Prep/HTML%20&%20CSS/02%20-%20Layouts,%20Positioning%20&%20Stacking/README.md) |
+| `03 - Cascade, Specificity & Modern CSS` | Specificity, `@layer`, Box Model, Container Queries & `:has()` | `todo` | [README.md](./Frontend%20Interview%20Prep/HTML%20&%20CSS/03%20-%20Cascade,%20Specificity%20&%20Modern%20CSS/README.md) |
+
+## Frontend Interview Prep — Testing & Debugging
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Unit & Component Testing` | Testing Trophy, Accessible Queries & Fake Timers (`node:test`) | `todo` | [README.md](./Frontend%20Interview%20Prep/Testing%20&%20Debugging/01%20-%20Unit%20&%20Component%20Testing/README.md) |
+| `02 - Mocking, MSW & E2E Testing` | MSW Network Interception & Playwright Auto-Retrying Assertions | `todo` | [README.md](./Frontend%20Interview%20Prep/Testing%20&%20Debugging/02%20-%20Mocking,%20MSW%20&%20E2E%20Testing/README.md) |
+
+## Frontend Interview Prep — Frontend System Design
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - RADIO Framework & Core Patterns` | RADIO 5-Step Method, Normalized Store & Design Tokens | `todo` | [README.md](./Frontend%20Interview%20Prep/Frontend%20System%20Design/01%20-%20RADIO%20Framework%20&%20Core%20Patterns/README.md) |
+| `02 - Real-World Case Studies` | News Feed, Typeahead Prefix Cache, Realtime Chat & CRDT/OT | `todo` | [README.md](./Frontend%20Interview%20Prep/Frontend%20System%20Design/02%20-%20Real-World%20Case%20Studies/README.md) |
+
+## Frontend Interview Prep — Build Tooling & DevOps
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - Bundlers, Vite & Tree Shaking` | Vite vs Webpack Graph, Tree Shaking & Vendor Chunking | `todo` | [README.md](./Frontend%20Interview%20Prep/Build%20Tooling%20&%20DevOps/01%20-%20Bundlers,%20Vite%20&%20Tree%20Shaking/README.md) |
+| `02 - Monorepos, CI & Observability` | `pnpm` Workspaces, Content-Hash Caching, Feature Flags & RUM | `todo` | [README.md](./Frontend%20Interview%20Prep/Build%20Tooling%20&%20DevOps/02%20-%20Monorepos,%20CI%20&%20Observability/README.md) |
+
+## Frontend Interview Prep — Frontend DSA
+
+| Module | Topic | Status | File |
+| --- | --- | --- | --- |
+| `01 - DOM Trees & UI Algorithms` | Mirror DOM Node, `getElementsByTagName` & Trie Autocomplete | `todo` | [README.md](./Frontend%20Interview%20Prep/Frontend%20DSA/01%20-%20DOM%20Trees%20&%20UI%20Algorithms/README.md) |
+| `02 - Async Graphs & Task Scheduling` | Concurrency `TaskRunner`, Sliding-Window Limiter & Topo Sort | `todo` | [README.md](./Frontend%20Interview%20Prep/Frontend%20DSA/02%20-%20Async%20Graphs%20&%20Task%20Scheduling/README.md) |

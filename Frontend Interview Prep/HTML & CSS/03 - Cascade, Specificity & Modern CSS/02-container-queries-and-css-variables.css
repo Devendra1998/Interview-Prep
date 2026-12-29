@@ -1,0 +1,27 @@
+/* Topic: Container Queries, :has() & Fluid Type with clamp() */
+
+:root {
+  --space-md: 1rem;
+  --heading-fluid: clamp(1.25rem, 1rem + 1.5vw, 2.25rem);
+}
+
+.widget-slot {
+  container-type: inline-size;
+  container-name: card-box;
+}
+
+.profile-card {
+  display: grid;
+  gap: var(--space-md);
+}
+
+@container card-box (min-width: 420px) {
+  .profile-card {
+    grid-template-columns: 80px 1fr;
+    align-items: center;
+  }
+}
+
+.form-field:has(input:user-invalid) label {
+  color: #dc2626;
+}

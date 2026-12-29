@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Semantic Landmarks & Accessible Form</title>
+  </head>
+  <body>
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="/home">Home</a></li>
+          <li><a href="/docs">Docs</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <article>
+        <h1>Sign Up</h1>
+        <form novalidate>
+          <div>
+            <label for="email">Work Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              aria-describedby="email-hint email-error"
+              aria-invalid="false"
+              required
+            />
+            <p id="email-hint">We never share your email.</p>
+            <p id="email-error" role="alert"></p>
+          </div>
+
+          <fieldset>
+            <legend>Account Role</legend>
+            <label><input type="radio" name="role" value="dev" checked /> Developer</label>
+            <label><input type="radio" name="role" value="design" /> Designer</label>
+          </fieldset>
+
+          <button type="submit">Create Account</button>
+        </form>
+      </article>
+    </main>
+
+    <footer><small>&copy; 2026 Interview Prep</small></footer>
+  </body>
+</html>

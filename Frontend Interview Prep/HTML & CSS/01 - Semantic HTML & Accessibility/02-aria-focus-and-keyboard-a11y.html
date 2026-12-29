@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ARIA Live Region & Disclosure Pattern</title>
+    <style>
+      button:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+      [hidden] { display: none; }
+    </style>
+  </head>
+  <body>
+    <button
+      id="faq-btn"
+      type="button"
+      aria-expanded="false"
+      aria-controls="faq-panel"
+    >
+      Show Interview Tip
+    </button>
+
+    <div id="faq-panel" hidden>
+      Keep interactive controls keyboard-reachable via Tab, Enter, Space, and Escape.
+    </div>
+
+    <!-- Pre-mounted live region for dynamic status announcements -->
+    <div id="status-announcer" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>

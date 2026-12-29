@@ -1,0 +1,25 @@
+/* Topic: Stacking Context Isolation & Safe Sticky Header */
+
+.card {
+  position: relative;
+  /* Creates clean local stacking context without needing z-index hacks */
+  isolation: isolate;
+}
+
+.card__badge {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 1; /* safely above card siblings, never leaks outside .card */
+}
+
+.page-wrapper {
+  /* Use overflow-x: clip instead of hidden so child position: sticky keeps working! */
+  overflow-x: clip;
+}
+
+.sticky-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}

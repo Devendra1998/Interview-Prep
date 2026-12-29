@@ -1,0 +1,27 @@
+/* Topic: Responsive Auto-Fit Grid, Sticky Footer & Flex min-width Fix */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 1rem;
+}
+
+.flex-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.flex-row__truncate {
+  flex: 1 1 0;
+  min-width: 0; /* critical: allows text-overflow ellipsis inside flex item */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-shell {
+  min-height: 100dvh; /* accounts for mobile dynamic browser URL bar */
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}

@@ -1,0 +1,21 @@
+/* Topic: Border-Box Reset & Predictable @layer Cascade */
+@layer reset, base, components, utilities;
+
+@layer reset {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  /* Even with higher specificity inside components, utilities layer wins cleanly */
+  .card .btn.btn-primary {
+    padding: 0.5rem 1rem;
+  }
+}
+
+@layer utilities {
+  .p-0 {
+    padding: 0;
+  }
+}
